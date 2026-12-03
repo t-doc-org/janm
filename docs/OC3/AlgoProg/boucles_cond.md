@@ -201,6 +201,7 @@ Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement 
 
 1.  ```{exec} python
     :editor:
+    :reset: show
     réponse = input("Tu aimes la pizza avec ananas ?")
     while réponse != "oui" and réponse != "Oui"
     réponse = input("Réfléchis bien ! Tu aimes la pizza ananas ?")
@@ -209,6 +210,7 @@ Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement 
 
 2.  ```{exec} python
     :editor:
+    :reset: show
     #Compte de 2 à 20 de 2 en 2
     compteur = 0
     while compteur >= 20:
@@ -220,6 +222,7 @@ Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement 
 
 3.  ```{exec} python
     :editor:
+    :reset: show
     quiz = input("Quelle est la capitale de la France ?")
     while quiz != "Paris":
         réponse = input("Faux ! Réessaie")
@@ -272,6 +275,7 @@ Vous avez fait 2 notes insuffisantes
 ```
 ```{exec} python
 :editor: 01a162e3-3a9a-706f-88b7-a98e33e61693
+:reset: show
 #Ecrivez votre code ici
 
 ```
@@ -310,6 +314,7 @@ Au revoir !
 
 ```{exec} python
 :editor: 01a162e3-3a9d-7ce0-823b-a631054e8186
+:reset: show
 #Ecrivez votre code ici
 
 ```

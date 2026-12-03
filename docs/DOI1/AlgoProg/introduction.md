@@ -18,6 +18,7 @@ Cette première ligne de code contient les éléments suivants :
 Ecrivez un programme affichant le texte `Salut, ça va ?` à l'utilisateur.
 ```{exec} python
 :editor: 01987b15-222b-7e91-9566-54093c8f61a8
+:reset: show
 
 ```
 ````{solution}
@@ -31,6 +32,7 @@ print("Salut ça va ?")
 Le programme suivant est censé afficher 2 textes à l'utilisateur. Cependant, chaque ligne de code contient une erreur. Quelles sont-elles ? Identifiez-les et corrigez-les.
 ```{exec} python
 :editor: 01987b15-36e5-7484-9f87-e4cd0e8b7cec
+:reset: show
 print(Je suis en première année au)
 print "Collège Sainte-Croix")
 ```

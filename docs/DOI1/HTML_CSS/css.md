@@ -304,6 +304,7 @@ les quatre erreurs.
 
 ```{exec} html
 :editor: d1e2f3a4-0001-4b2b-9c2b-200000000001
+:reset: show
 :style: height: 22rem;
 <!DOCTYPE html>
 <html>
@@ -389,6 +390,7 @@ Complétez les règles CSS pour:
 
 ```{exec} html
 :editor: f6a7b8c9-d0e1-2345-fab0-678901234567
+:reset: show
 :style: height: 16rem;
 <!DOCTYPE html>
 <html>
@@ -417,6 +419,7 @@ Complétez les règles CSS pour:
 ```{exec} html
 :when: load click
 :editor: 019d199d-d1ca-7b3e-8b8f-bacb7d4c5e65
+:reset: show
 :style: height: 16rem;
 <!DOCTYPE html>
 <html>
@@ -616,6 +619,7 @@ Complétez le CSS pour:
 
 ```{exec} html
 :editor: 07b8c9d0-e1f2-3456-0abc-789012345678
+:reset: show
 :style: height: 16rem;
 <!DOCTYPE html>
 <html>
@@ -642,6 +646,7 @@ Complétez le CSS pour:
 ```{exec} html
 :when: load click
 :editor: 019d199d-d1ca-7f08-aaaa-7f7f6c6c5033
+:reset: show
 :style: height: 16rem;
 <!DOCTYPE html>
 <html>
@@ -772,6 +777,7 @@ Dans la page ci-dessous :
 
 ```{exec} html
 :editor: 101cf45e-77c9-45c5-87bc-f827bfc3784d
+:reset: show
 :style: height: 18rem;
 <!DOCTYPE html>
 <html>
@@ -798,6 +804,7 @@ HTML) **et** écrire les règles CSS correspondantes.
 ```{exec} html
 :when: load click
 :editor: 9c78d09c-5202-4502-b3ec-126ebd08a3be
+:reset: show
 :style: height: 18rem;
 <!DOCTYPE html>
 <html>

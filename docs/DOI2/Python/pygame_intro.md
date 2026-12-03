@@ -90,6 +90,7 @@ Le programme ci-dessous affiche un écran jaune de 600x600 pixels : la couleur `
 ```{exec} python
 :then: pygame_end
 :editor: b21b5606-40b3-48e0-bd9f-a7a3212d8c08
+:reset: show
 while True:
   refresh((255, 255, 0))
 ```
@@ -111,6 +112,7 @@ Combien de temps faut-il pour passer du noir au bleu ? Est-ce cohérent avec 60 
 ```{exec} python
 :then: pygame_end
 :editor: 1dcfbe1a-b394-48e2-901a-05b6906a8d1c
+:reset: show
 while True:
   refresh((0, 0, 0))
 ```
@@ -154,6 +156,7 @@ roger = Actor("roger.png", 300, 50)
 ```{exec} python
 :then: pygame_end
 :editor: e7c9c6dc-f4fd-4bf3-854a-7af5b3353b71
+:reset: show
 roger = Actor("roger.png", 300, 50)
 
 while True:
@@ -203,6 +206,7 @@ Il est pratique de ranger la vitesse dans une variable, comme dans le programme 
 ```{exec} python
 :then: pygame_end
 :editor: 47ae34c1-56ff-4154-bb98-1ff2bb2bbdfd
+:reset: show
 roger = Actor("roger.png", 300, 300)
 vitesse = 2
 
@@ -270,6 +274,7 @@ while True:
 ```{exec} python
 :then: pygame_end
 :editor: 7e7a514a-f4f2-4db8-a793-7022d0130e8f
+:reset: show
 roger = Actor("roger.png", 300, 300)
 
 while True:
@@ -322,6 +327,7 @@ Il existe une deuxième fonction : `get_new_keys()`. Elle ne donne que les touch
 ```{exec} python
 :then: pygame_end
 :editor: b16be177-7073-4864-81b4-d8a9d2186825
+:reset: show
 roger = Actor("roger.png", 300, 300)
 taille = 1
 
@@ -356,6 +362,7 @@ Avec `get_pressed_keys()`, Roger grandit 60 fois par seconde tant que la touche 
 ```{exec} python
 :then: pygame_end
 :editor: 95d94480-491d-48e8-8878-ca5fbf7d4855
+:reset: show
 panier = Actor("basket.png", 300, 550)
 
 while True:
@@ -395,6 +402,7 @@ Pour que le jeu ne soit pas toujours le même, `randint(a, b)` tire un nombre en
 ```{exec} python
 :then: pygame_end
 :editor: eaeb86b8-2420-42b0-a939-a237f9310994
+:reset: show
 roger = Actor("roger.png", 100, 100)
 fraise = Actor("strawberry.png", 300, 300)
 vitesse = 3
@@ -471,6 +479,7 @@ Les paramètres sont : le texte, sa position (centre), la couleur du texte, puis
 ```{exec} python
 :then: pygame_end
 :editor: e92c65fd-d691-4645-b57f-fe2d34c675cd
+:reset: show
 roger = Actor("roger.png", 100, 100)
 fraise = Actor("strawberry.png", 300, 300)
 score = 0
@@ -536,6 +545,7 @@ Le programme ci-dessous affiche un compte à rebours de 10 secondes (`f"{chrono}
 ```{exec} python
 :then: pygame_end
 :editor: 6931cb93-d054-40d4-9270-92910e428a7b
+:reset: show
 chrono = Timer(10)
 chrono.start()
 txt_temps = Text("", 300, 30, (0, 0, 0))
@@ -617,6 +627,7 @@ Le programme ci-dessous fait tomber une orange chaque seconde, à une position h
 ```{exec} python
 :then: pygame_end
 :editor: 4a743f3a-0419-4f6a-9e3e-901432608d72
+:reset: show
 oranges = []
 timer_oranges = Timer(1)
 timer_oranges.start()
@@ -735,6 +746,7 @@ Idées pour aller plus loin :
 ```{exec} python
 :then: pygame_end
 :editor: 73cf25f6-2369-41d3-826e-39d6c50a7818
+:reset: show
 while True:
   refresh((111, 255, 255))
 ```

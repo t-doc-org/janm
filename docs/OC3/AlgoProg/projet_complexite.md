@@ -100,6 +100,7 @@ Appelez ensuite chaque fonction sur des listes aléatoires de 10, 100 et 1000 é
 
 ```{exec} python
 :editor: 01a1e844-f8b7-7a47-ba80-823364d0e2f1
+:reset: show
 from random import randint
 
 def liste_aleatoire(n):

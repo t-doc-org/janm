@@ -127,6 +127,7 @@ Chacun des programmes suivants comporte au moins une erreur. Parfois, cette erre
 Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement et affichent un résultat logique.
 1.  ```{exec} python
     :editor:
+    :reset: show
     collège = input("Dans quel collège es-tu ?")
     if collège = STX:
         print("Tu es dans le meilleur collège !")
@@ -135,6 +136,7 @@ Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement 
 
 2.  ```{exec} python
     :editor:
+    :reset: show
     âge = int(input("Quel âge as-tu ?"))
     if âge < 18:
     print("Tu es majeur")
@@ -143,6 +145,7 @@ Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement 
     ```
 3.  ```{exec} python
     :editor:
+    :reset: show
     nombre = float(input("Entre un nombre"))
     
     if nombre > 0:
@@ -156,6 +159,7 @@ Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement 
 
 4.  ```{exec} python
     :editor:
+    :reset: show
     métier = input("Quel est ton métier ?")
     
     if métier == "étudiant" or "étudiante":
@@ -166,6 +170,7 @@ Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement 
 
 5.  ```{exec} python
     :editor:
+    :reset: show
     note = float(input("Quelle est ta dernière note en informatique"))
     
     if note >= 1 and <= 6:
@@ -252,6 +257,7 @@ Pour une solution optimale, essayez de n'utiliser qu'une seule fois la fonction 
 
 ```{exec} python
 :editor: 01a162e3-3a8c-739e-936a-fb407447e502
+:reset: show
 # Écrivez votre code ici
 
 ```
@@ -294,6 +300,7 @@ Sinon
 
 ```{exec} python
 :editor: 01a162e3-3a8e-7d29-beb8-4ab1727e985d
+:reset: show
 participation = input("Veux-tu répondre à mon quiz ?")
 #Complétez le code ici
 
@@ -351,6 +358,7 @@ Le prix final est 50.0 CHF
 
 ```{exec} python
 :editor: 01a162e3-3a92-7bf6-858f-0ed5e02c1ed5
+:reset: show
 # Écrivez votre code ici
 
 ```

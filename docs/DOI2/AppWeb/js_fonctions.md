@@ -58,6 +58,7 @@ parenthèses `()`. La syntaxe est identique à Python.
 
 ```{exec} html
 :editor: 019f01a0-0300-7300-8300-000000000300
+:reset: show
 :style: max-height: 20rem;
 :output-style: height: 0;
 <!DOCTYPE html>
@@ -170,6 +171,7 @@ Le code ci-dessous définit 2 fonctions avec paramètres. Complétez le programm
 
 ```{exec} html
 :editor: 019f01a0-0302-7302-8302-000000000302
+:reset: show
 :style: max-height: 18rem;
 :output-style: height: 0;
 <!DOCTYPE html>
@@ -219,6 +221,7 @@ Bienvenue Alice !
 
 ```{exec} html
 :editor: 019f01a0-0303-7303-8303-000000000303
+:reset: show
 :style: max-height: 20rem;
 :output-style: height: 0;
 <!DOCTYPE html>

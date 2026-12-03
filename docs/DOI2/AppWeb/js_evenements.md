@@ -52,6 +52,7 @@ Voici un exemple complet : un clic sur le bouton change le texte du titre.
 
 ```{exec} html
 :editor: 019f01a0-0500-7500-8500-000000000500
+:reset: show
 :style: max-height: 22rem;
 <!DOCTYPE html>
 <html><body>
@@ -110,6 +111,7 @@ du paragraphe en `"Bravo, ça marche !"`.
 
 ```{exec} html
 :editor: 019f01a0-0502-7502-8502-000000000502
+:reset: show
 :style: max-height: 20rem;
 <!DOCTYPE html>
 <html><body>
@@ -155,6 +157,7 @@ Rappel : on change le fond de la page avec
 
 ```{exec} html
 :editor: 019f01a0-0503-7503-8503-000000000503
+:reset: show
 :style: max-height: 22rem;
 <!DOCTYPE html>
 <html><body>
@@ -193,6 +196,7 @@ Corrigez-les pour qu'un clic sur le bouton change le titre en `"Youpi !"`.
 
 ```{exec} html
 :editor: 019f01a0-0504-7504-8504-000000000504
+:reset: show
 :style: max-height: 22rem;
 <!DOCTYPE html>
 <html><body>
@@ -243,6 +247,7 @@ Créez la page suivante avec un paragraphe et **trois boutons** :
 
 ```{exec} html
 :editor: 019f01a0-0505-7505-8505-000000000505
+:reset: show
 :style: max-height: 24rem;
 <!DOCTYPE html>
 <html><body>
@@ -291,6 +296,7 @@ Complétez le code pour créer un petit **quiz** :
 
 ```{exec} html
 :editor: 019f01a0-0506-7506-8506-000000000506
+:reset: show
 :style: max-height: 24rem;
 <!DOCTYPE html>
 <html><body>

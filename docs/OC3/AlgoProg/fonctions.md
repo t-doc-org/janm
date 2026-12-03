@@ -278,6 +278,7 @@ Chacun des programmes suivants comporte au moins une erreur. Parfois, cette erre
 Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement et affichent un résultat logique.
 1.  ```{exec} python
     :editor:
+    :reset: show
     def périmètre_carré(côté):
         périmètre = côté * 4
         print(périmètre)
@@ -290,6 +291,7 @@ Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement 
 
 2.  ```{exec} python
     :editor:
+    :reset: show
     def maximum(liste):
         maximum = -99999
         for n in liste:
@@ -304,6 +306,7 @@ Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement 
 
 3.  ```{exec} python
     :editor:
+    :reset: show
     def applique_réduction(prix, code):
         if code == "STX":
             return prix * 0.8
@@ -324,6 +327,7 @@ Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement 
 
 4.  ```{exec} python
     :editor:
+    :reset: show
     def ajoute_s(mot, nombre):
         if nombre > 1:
             mot + "s"
@@ -422,6 +426,7 @@ Si les deux sanctions sont pareilles, votre programme affichera en plus : `Deux 
 
 ```{exec} python
 :editor: 01a162e5-bacb-73c2-a238-c174e281f5a9
+:reset: show
 
 def sanctions_STX(n_retards, n_absences_inj):
 
@@ -464,6 +469,7 @@ pizzas d'une carte et la température moyenne de la semaine.
 
 ```{exec} python
 :editor: 01a162e5-bacd-79a3-90ab-3180fa2f88f8
+:reset: show
 def moyenne(liste):
     # Complétez le corps de la fonction
 

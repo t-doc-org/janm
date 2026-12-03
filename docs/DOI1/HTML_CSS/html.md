@@ -363,6 +363,7 @@ Observez la différence de taille entre les niveaux de titres.
 
 ```{exec} html
 :editor: 7a1b2c3d-4e5f-6a7b-8c9d-0e1f2a3b4c5d
+:reset: show
 :style: height: 14rem;
 <!DOCTYPE html>
 <html>
@@ -380,6 +381,7 @@ Observez la différence de taille entre les niveaux de titres.
 ```{exec} html
 :when: load click
 :editor:
+:reset: show
 :style: height: 14rem;
 <!DOCTYPE html>
 <html>
@@ -407,6 +409,7 @@ celui attendu. Exécutez chaque code pour observer le problème, puis corrigez-l
 1.  Le titre et le paragraphe devraient avoir des tailles différentes, mais tout s'affiche en énorme.
     ```{exec} html
     :editor: c1a2b3c4-0001-4a1a-9b1a-100000000001
+    :reset: show
     :style: height: 13rem;
     :output-style: height:10rem;
     <!DOCTYPE html>
@@ -426,6 +429,7 @@ celui attendu. Exécutez chaque code pour observer le problème, puis corrigez-l
     à la même taille.
     ```{exec} html
     :editor: d1e2f3a4-0002-4b1a-9c1a-200000000002
+    :reset: show
     :style: height: 14rem;
     :output-style: height:10rem;
     <!DOCTYPE html>
@@ -445,6 +449,7 @@ celui attendu. Exécutez chaque code pour observer le problème, puis corrigez-l
 3.  Cette page devrait afficher un titre et un paragraphe, mais rien ne s'affiche.
     ```{exec} html
     :editor: d1e2f3a4-0003-4b1a-9c1a-200000000003
+    :reset: show
     :style: height: 13rem;
     :output-style: height:10rem;
     <!DOCTYPE html>
@@ -531,6 +536,7 @@ Ajoutez :
 
 ```{exec} html
 :editor: e2f3a4b5-6c7d-8e9f-0a1b-300000000001
+:reset: show
 :style: height: 16rem;
 <!DOCTYPE html>
 <html>
@@ -548,6 +554,7 @@ Ajoutez :
 ```{exec} html
 :when: load click
 :editor:
+:reset: show
 :style: height: 20rem;
 <!DOCTYPE html>
 <html>
@@ -577,6 +584,7 @@ problème, puis corrigez-le.
 1.  Le mot « Wikipédia » devrait être un lien cliquable, mais ce n'est que du texte.
     ```{exec} html
     :editor: c1a2b3c4-0002-4a1a-9b1a-100000000002
+    :reset: show
     :style: height: 13rem;
     :output-style: height:8rem;
     <!DOCTYPE html>
@@ -595,6 +603,7 @@ problème, puis corrigez-le.
     seule ligne.
     ```{exec} html
     :editor: c1a2b3c4-0003-4a1a-9b1a-100000000003
+    :reset: show
     :style: height: 16rem;
     :output-style: height:8rem;
     <!DOCTYPE html>
@@ -617,6 +626,7 @@ problème, puis corrigez-le.
 3.  Au lieu d'afficher l'image, la page affiche le lien sous forme de texte.
     ```{exec} html
     :editor: c1a2b3c4-0004-4a1a-9b1a-100000000004
+    :reset: show
     :style: height: 15rem;
     :output-style: height:10rem;
     <!DOCTYPE html>
@@ -702,6 +712,7 @@ En utilisant l'éditeur ci-dessous, ajoutez dans le `<body>` :
 
 ```{exec} html
 :editor: 8b2c3d4e-5f6a-7b8c-9d0e-1f2a3b4c5d6e
+:reset: show
 :style: height: 14rem;
 <!DOCTYPE html>
 <html>
@@ -719,6 +730,7 @@ En utilisant l'éditeur ci-dessous, ajoutez dans le `<body>` :
 ```{exec} html
 :when: load click
 :editor:
+:reset: show
 :style: height: 14rem;
 <!DOCTYPE html>
 <html>
@@ -743,6 +755,7 @@ En utilisant l'éditeur ci-dessous, ajoutez dans le `<body>` :
 
 ```{exec} html
 :editor: 9c3d4e5f-6a7b-8c9d-0e1f-2a3b4c5d6e7f
+:reset: show
 :style: height: 14rem;
 <!DOCTYPE html>
 <html>
@@ -760,6 +773,7 @@ En utilisant l'éditeur ci-dessous, ajoutez dans le `<body>` :
 ```{exec} html
 :when: load click
 :editor:
+:reset: show
 :style: height: 18rem;
 <!DOCTYPE html>
 <html>
@@ -797,6 +811,7 @@ En utilisant l'éditeur ci-dessous, ajoutez dans le `<body>` :
 
 ```{exec} html
 :editor: ad4e5f6a-7b8c-9d0e-1f2a-3b4c5d6e7f8a
+:reset: show
 :style: height: 14rem;
 <!DOCTYPE html>
 <html>
@@ -814,6 +829,7 @@ En utilisant l'éditeur ci-dessous, ajoutez dans le `<body>` :
 ```{exec} html
 :when: load click
 :editor:
+:reset: show
 :style: height: 14rem;
 <!DOCTYPE html>
 <html>
@@ -837,6 +853,7 @@ En utilisant l'éditeur ci-dessous, complétez le tableau pour représenter votr
 
 ```{exec} html
 :editor: be5f6a7b-8c9d-0e1f-2a3b-4c5d6e7f8a9b
+:reset: show
 :style: height: 18rem;
 <!DOCTYPE html>
 <html>
@@ -860,6 +877,7 @@ En utilisant l'éditeur ci-dessous, complétez le tableau pour représenter votr
 ```{exec} html
 :when: load click
 :editor:
+:reset: show
 :style: height: 20rem;
 <!DOCTYPE html>
 <html>

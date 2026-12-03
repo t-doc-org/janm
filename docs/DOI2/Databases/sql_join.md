@@ -161,6 +161,7 @@ Lorsqu'on utilise plusieurs tables en même temps dans une requête, il est parf
 :after: sql-create-insert-all
 :name: sql-join1
 :editor:
+:reset: show
 SELECT *
 FROM Utilisateur
 JOIN Emprunt ON Emprunt.utilisateur = Utilisateur.id_utilisateur
@@ -172,6 +173,7 @@ On peut utiliser autant de `JOIN` que souhaité pour coller plusieurs tables ens
 :after: sql-create-insert-all
 :name: sql-join2
 :editor:
+:reset: show
 SELECT *
 FROM Utilisateur
 JOIN Emprunt ON Emprunt.utilisateur = Utilisateur.id_utilisateur
@@ -184,6 +186,7 @@ Cette requête peut être simplement complétée par un `WHERE` et affinée apr�
 :after: sql-create-insert-all
 :name: sql-join3
 :editor:
+:reset: show
 SELECT Livre.titre
 FROM Utilisateur
 JOIN Emprunt ON Emprunt.utilisateur = Utilisateur.id_utilisateur
@@ -250,6 +253,7 @@ conditions des `JOIN`. Complétez les `______`.
 ```{exec} sql
 :after: sql-create-insert-all
 :editor: 3ccaaa86-04f7-45d9-b72c-b386369d1284
+:reset: show
 SELECT Livre.titre
 FROM Utilisateur
 JOIN Emprunt ON ______ = ______
@@ -273,6 +277,7 @@ WHERE Utilisateur.nom = 'Petit'
 ```{exec} sql
 :after: sql-create-insert-all
 :editor: 7ea5d478-b0f8-4d6b-a4b6-997c0f3f4779
+:reset: show
 SELECT Utilisateur.nom, Utilisateur.prenom
 FROM Livre
 JOIN Emprunt ON ______ = ______
@@ -298,6 +303,7 @@ quelle table on commence, ce sont toujours les mêmes flèches du schéma que l'
 ```{exec} sql
 :after: sql-create-insert-all
 :editor: c3696475-94c3-4264-b4b3-7607e3940cc2
+:reset: show
 SELECT ______, ______
 FROM Utilisateur
 JOIN Emprunt ON ______ = ______
@@ -408,6 +414,7 @@ un `ORDER BY` et lisez la **première ligne** affichée.
 ```{exec} sql
 :after: cinema
 :editor: 0c724ada-76b5-4c16-82af-b11266c2a9ed
+:reset: show
 ```
 ````{solution}
 ```{exec} sql
@@ -424,6 +431,7 @@ WHERE Seance.heure = 1030
 ```{exec} sql
 :after: cinema
 :editor: cedacee2-671e-45c9-9403-59ffa91ba3e9
+:reset: show
 ```
 ````{solution}
 ```{exec} sql
@@ -441,6 +449,7 @@ WHERE Film.titre = 'Parasite' AND Seance.heure = 2100
 ```{exec} sql
 :after: cinema
 :editor: ce2e9b60-40a5-412d-a8bc-60eb587d3019
+:reset: show
 ```
 ````{solution}
 ```{exec} sql
@@ -458,6 +467,7 @@ WHERE Film.titre = 'Interstellar' AND Seance.heure = 2000
 ```{exec} sql
 :after: cinema
 :editor: 408d63cd-31e6-4274-b12e-18107d1a9a91
+:reset: show
 ```
 ````{solution}
 ```{exec} sql
@@ -474,6 +484,7 @@ WHERE Seance.heure = 2200
 ```{exec} sql
 :after: cinema
 :editor: 36d46adf-e819-4ecf-a6fc-575a70dfe50e
+:reset: show
 ```
 ````{solution}
 ```{exec} sql
@@ -491,6 +502,7 @@ WHERE Film.realisateur = 'Christopher Nolan' AND Seance.heure = 1100
 ```{exec} sql
 :after: cinema
 :editor: fa18879a-d1f7-475c-bdcb-4601c6519f83
+:reset: show
 ```
 ````{solution}
 ```{exec} sql
@@ -508,6 +520,7 @@ WHERE Salle.nom = 'Verte' AND Seance.heure = 1400
 ```{exec} sql
 :after: cinema
 :editor: 3a4cbd10-d2ac-424b-b73a-61dc30fcdd2a
+:reset: show
 ```
 ````{solution}
 ```{exec} sql
@@ -524,6 +537,7 @@ ORDER BY Seance.prix ASC
 ```{exec} sql
 :after: cinema
 :editor: 952844a2-eb71-4540-9f3c-c07f751641a0
+:reset: show
 ```
 ````{solution}
 ```{exec} sql
@@ -566,6 +580,7 @@ un `ORDER BY` et lisez la **première ligne** affichée.
 1. Pour s'échauffer sans utiliser encore de `JOIN`, trouvez quelle branche est donnée en salle P110 à 13h30. (Attention le format d'heure est tel que 16h30 = 1630, 9h00 = 900) {input}`géographie`
 ```{exec} sql
 :editor: 019985a8-4b28-7d3c-9e1d-ecb1a508fda5
+:reset: show
 :after: isa
 :output-style: max-height: 30rem
 
@@ -584,6 +599,7 @@ SELECT branche FROM Cours WHERE salle = 'P110' AND heure_debut = 1330
 2. Quel est le nom de famille du MCL (Maître De Classe) de la 1F2 ? Pour cette requête et les suivantes, vous aurez besoin d'un `JOIN`. {input}`dupont`
 ```{exec} sql
 :editor: 019985c0-a579-7f12-8a48-4d51b654c27b
+:reset: show
 :after: isa
 :output-style: max-height: 30rem
 ```
@@ -601,6 +617,7 @@ WHERE Classe.nom = '1F2'
 3. Quel est le nom de la classe ayant comme MCL un enseignant dont le prénom est *Antoine*. {input}`1bp1`
 ```{exec} sql
 :editor: 019985c1-9110-7e3d-a352-36ad2dfe1a20
+:reset: show
 :after: isa
 :output-style: max-height: 30rem
 ```
@@ -619,6 +636,7 @@ WHERE Enseignant.prenom = 'Antoine'
 4. Quelle branche donne *Laura Conti* ? {input}`histoire`
 ```{exec} sql
 :editor: 019985c6-dbf3-7646-87b5-e474dc29ff4d
+:reset: show
 :after: isa
 :output-style: max-height: 30rem
 ```
@@ -638,6 +656,7 @@ WHERE Enseignant.nom = 'Conti' AND Enseignant.prenom = 'Laura'
 5. Dans quelle classe se trouve *Eva Savary* ? {input}`2d2`
 ```{exec} sql
 :editor: 019985c8-01c1-73a7-a057-0973939a6a4f
+:reset: show
 :after: isa
 :output-style: max-height: 30rem
 ```
@@ -657,6 +676,7 @@ WHERE Eleve.nom = 'Savary' AND Eleve.prenom = 'Eva'
 6. Quel est le nom de famille de l'enseignant.e de Français travaillant avec le plus petit taux ?{input}`schaller`
 ```{exec} sql
 :editor: 019985cc-5ff2-73d5-ac57-5b195c17521b
+:reset: show
 :after: isa
 :output-style: max-height: 30rem
 ```
@@ -677,6 +697,7 @@ ORDER BY taux_travail ASC
 7. Quelle classe a cours de Physique en salle E220  ?{input}`1d1`
 ```{exec} sql
 :editor: 019985d5-c6e4-7722-ba09-68435801cbea
+:reset: show
 :after: isa
 :output-style: max-height: 30rem
 ```
@@ -697,6 +718,7 @@ WHERE branche = 'Physique' AND salle = 'E220'
 8. Quelle est la branche qui finit le plus tard pour la classe 2F2 ?{input}`sport`
 ```{exec} sql
 :editor: 019985d9-12a9-706e-8b3e-30248076d364
+:reset: show
 :after: isa
 :output-style: max-height: 30rem
 ```
@@ -730,6 +752,7 @@ Répondez aux questions ci-dessous en n'utilisant **qu'une seule** requête SQLi
 1. Quel est le nom de famille du MCL de *Sara Ngoy* ? {input}`keller`
 ```{exec} sql
 :editor: 019985dd-ae95-7e26-bcc9-71316b123284
+:reset: show
 :after: isa
 :output-style: max-height: 30rem
 ```
@@ -751,6 +774,7 @@ WHERE Eleve.prenom = 'Sara' AND Eleve.nom = 'Ngoy'
 2. Dans quelle salle à lieu le cours de Français de la classe de l'élève Emma Durand?  {input}`p101`
 ```{exec} sql
 :editor: db7245d0-f7fa-4185-b504-c6c0b39857af
+:reset: show
 :after: isa
 :output-style: max-height: 30rem
 ```
@@ -774,6 +798,7 @@ where eleve.nom='Durand' and eleve.prenom='Emma' and branche='Français'
 3. Quelle branche que suit l’élève Clara Zaugg finit le plus tard ?  {input}`musique`
 ```{exec} sql
 :editor: 3de3c6ea-49c0-41a3-8509-2e30a0513720
+:reset: show
 :after: isa
 :output-style: max-height: 30rem
 ```
@@ -798,6 +823,7 @@ ORDER BY Cours.heure_fin DESC
 4. Quel enseignant donne quel cours à Elio de la 3BP1 dans la Salle E205 ? Pour contrôler votre réponse, écrivez le prénom et nom de l'enseignant suivi directement de la branche {input}`marco rossi informatique`
 ```{exec} sql
 :editor: 47c8a246-9d36-4d44-9767-9e3b74b87358
+:reset: show
 :after: isa
 :output-style: max-height: 30rem
 ```

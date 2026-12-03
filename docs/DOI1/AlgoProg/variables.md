@@ -155,6 +155,7 @@ Trouvez ces erreurs et corrigez-les.
 
 ```{exec} python
 :editor: 01987eac-6664-7a95-aa28-f73f9e4cc25a
+:reset: show
 6 = age
 message = Je suis absent
 note = 4,5
@@ -288,6 +289,7 @@ Finalement, affichez la moyenne calculée avec un `print()`. Le programme devrai
 
 ```{exec} python
 :editor: 01987eb9-f096-7b0c-a022-445cb30469ee
+:reset: show
 math = 
 francais = 
 allemand = 
@@ -330,6 +332,7 @@ Dans le `print()`, on commence par mettre le texte en guillemets, puis on le sé
 
 ```{exec} python
 :editor: 01987ec3-570e-74b8-9c99-80738baa4db6
+:reset: show
 #Ecrivez votre code ici
 
 ```
@@ -352,6 +355,7 @@ Le programme ci-dessous contient 2 erreurs dues à l'ordre des opérations. C'es
 
 ```{exec} python
 :editor: 01987ec9-c2b6-78b5-9ceb-ebe049d5f3f5
+:reset: show
 prix_haricots = 3.5
 prix_carottes = 2.9
 prix_poulet = 9.9
@@ -395,6 +399,7 @@ Affichez le montant que chaque élève devra payer sachant que dans cet univers 
 
 ```{exec} python
 :editor: 01987ee4-8971-7a6e-8535-e69a98261be1
+:reset: show
 nombre_élèves =
 
 #Calcul du prix du bowling

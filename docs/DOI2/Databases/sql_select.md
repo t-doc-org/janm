@@ -186,6 +186,7 @@ L'instruction `SELECT ... FROM ...` permet de rechercher des données dans une t
 :after: sql-create-insert-all
 :name: sql-livre-select1
 :editor:
+:reset: show
 SELECT titre, auteur FROM Livre
 ```
 
@@ -195,6 +196,7 @@ Et celle-ci affiche le nom et le prénom de tous les utilisateurs de la biblioth
 :after: sql-create-insert-all
 :name: sql-user-select1
 :editor:
+:reset: show
 SELECT nom, prenom FROM Utilisateur
 ```
 
@@ -205,6 +207,7 @@ Si on souhaite ne pas avoir de lignes "doublons" dans les résultats, on peut fa
 :after: sql-create-insert-all
 :name: sql-livre-select2
 :editor:
+:reset: show
 SELECT DISTINCT auteur FROM Livre
 ```
 
@@ -214,6 +217,7 @@ On peut également utiliser `SELECT *` pour sélectionner toutes les colonnes d'
 :after: sql-create-insert-all
 :name: sql-livre-select3
 :editor:
+:reset: show
 SELECT * FROM Livre
 ```
 
@@ -224,6 +228,7 @@ Les requêtes `SELECT` peuvent être suivies des mots-clef `ORDER BY` afin de tr
 :after: sql-create-insert-all
 :name: sql-livre-select-order-by
 :editor:
+:reset: show
 SELECT titre, prix FROM Livre
 ORDER BY prix DESC
 ```
@@ -236,6 +241,7 @@ Les résultats obtenus à l'aide d'une requête `SELECT ... FROM ...` peuvent ê
 :after: sql-create-insert-all
 :name: sql-livre-select4
 :editor:
+:reset: show
 SELECT * FROM Livre WHERE prix <= 10
 ```
 
@@ -245,6 +251,7 @@ Celle ci-dessous permet de sélectionner les titres de livre écrit par J.K. Row
 :after: sql-create-insert-all
 :name: sql-livre-select5
 :editor:
+:reset: show
 SELECT titre FROM Livre WHERE auteur = 'J.K. Rowling'
 ```
 ### Opérateurs logiques
@@ -254,6 +261,7 @@ Comme en Python, il est possible de chaîner plusieurs conditions avec les opér
 :after: sql-create-insert-all
 :name: sql-livre-select6
 :editor:
+:reset: show
 SELECT titre FROM Livre WHERE auteur = 'Alexandre Dumas' OR Auteur = 'Gustave Flaubert'
 ```
 
@@ -263,6 +271,7 @@ La requête suivante permet d'afficher les titres des livres écrits par J.K. Ro
 :after: sql-create-insert-all
 :name: sql-livre-select7
 :editor:
+:reset: show
 SELECT titre FROM Livre WHERE auteur = 'J.K. Rowling' AND date_pub > '2003-12-31'
 ```
 
@@ -282,6 +291,7 @@ Le mot-clef `LIKE` peut s'utiliser comme un opérateur de comparaison sur du tex
     :after: sql-create-insert-all
     :name: sql-livre-select8
     :editor:
+    :reset: show
     SELECT * FROM Livre WHERE titre LIKE 'Harry%'
     ```
  - La valeur se termine par un certain texte. Par exemple pour trouver tous les livres dont la date de publication se termine par "2". Cette fois, le signe `%` doit précéder la valeur terminant le mot.
@@ -289,6 +299,7 @@ Le mot-clef `LIKE` peut s'utiliser comme un opérateur de comparaison sur du tex
     :after: sql-create-insert-all
     :name: sql-livre-select9
     :editor:
+    :reset: show
     SELECT * FROM Livre WHERE date_pub LIKE '%2'
     ```
  - La valeur contient un certain texte. Par exemple pour trouver tous les livres dont le titre contient "le". Le signe `%` doit ici entourer la valeur à contenir.
@@ -296,6 +307,7 @@ Le mot-clef `LIKE` peut s'utiliser comme un opérateur de comparaison sur du tex
     :after: sql-create-insert-all
     :name: sql-livre-select10
     :editor:
+    :reset: show
     SELECT * FROM Livre WHERE titre LIKE '%le%'
     ```
 
@@ -437,6 +449,7 @@ chef-lieu est Bellinzone.
 ```{exec} sql
 :after: sql-canton
 :editor: 5e6516e0-18bb-4d38-8c90-767e1fd1f729
+:reset: show
 ```
 
 ````{solution}
@@ -452,6 +465,7 @@ population est inférieure à 300'000 habitants.
 ```{exec} sql
 :after: sql-canton
 :editor: 57e619f9-cc9e-47d6-9cf5-a510f74465df
+:reset: show
 ```
 
 ````{solution}
@@ -467,6 +481,7 @@ l'ordre alphabétique des abréviations.
 ```{exec} sql
 :after: sql-canton
 :editor: e584473c-6e0d-41ca-bad5-b7f1888eae10
+:reset: show
 ```
 
 ````{solution}
@@ -482,6 +497,7 @@ des cantons.
 ```{exec} sql
 :after: sql-canton
 :editor: caf9b02f-d802-4876-a1ad-0b183c6bdc41
+:reset: show
 ```
 
 ````{solution}
@@ -499,6 +515,7 @@ petit.
 ```{exec} sql
 :after: sql-canton
 :editor: 591d0ad5-71f4-4f8c-9281-f2639abe7a2e
+:reset: show
 ```
 
 ````{solution}
@@ -514,6 +531,7 @@ plus de 100 communes et une population inférieure à 500'000 habitants.
 ```{exec} sql
 :after: sql-canton
 :editor: 5dc7f7ee-caa7-439c-90a6-c636d8e15551
+:reset: show
 ```
 
 ````{solution}
@@ -529,6 +547,7 @@ chef-lieu est Altdorf ou le nombre de communes supérieur ou égal à 150.
 ```{exec} sql
 :after: sql-canton
 :editor: 80d34995-7472-4051-a8af-577363ee3858
+:reset: show
 ```
 
 ````{solution}
@@ -544,6 +563,7 @@ n'est pas FR.
 ```{exec} sql
 :after: sql-canton
 :editor: cfa9c7e3-cead-4b27-9405-3644a1b27335
+:reset: show
 ```
 
 ````{solution}
@@ -559,6 +579,7 @@ la population se trouve entre 300'000 et 500'000 habitants.
 ```{exec} sql
 :after: sql-canton
 :editor: 931ab749-fafb-4d51-b65f-c0c6aedd893a
+:reset: show
 ```
 
 ````{solution}
@@ -578,6 +599,7 @@ pas ce qui était demandé. Corrigez-les.
     ```{exec} sql
     :after: sql-create-insert-all
     :editor: 3109bb2e-716c-4e17-8e36-701035f5490b
+    :reset: show
     SELECT titre WHERE prix < 10
     ```
 
@@ -585,6 +607,7 @@ pas ce qui était demandé. Corrigez-les.
     ```{exec} sql
     :after: sql-create-insert-all
     :editor: ae2942b9-e605-443d-8e70-047dfdca6316
+    :reset: show
     SELECT * FROM Livre WHERE auteur = Victor Hugo
     ```
 
@@ -592,6 +615,7 @@ pas ce qui était demandé. Corrigez-les.
     ```{exec} sql
     :after: sql-create-insert-all
     :editor: 3ebce8a4-10ca-495a-954f-c35bcf45f3c8
+    :reset: show
     SELECT * FROM Livre ORDER prix BY DESC
     ```
 
@@ -599,6 +623,7 @@ pas ce qui était demandé. Corrigez-les.
     ```{exec} sql
     :after: sql-create-insert-all
     :editor: d9569268-b095-4a11-af6f-1aace3bfdb1c
+    :reset: show
     SELECT * FROM Livre WHERE titre LIKE 'Harry'
     ```
 
@@ -606,6 +631,7 @@ pas ce qui était demandé. Corrigez-les.
     ```{exec} sql
     :after: sql-create-insert-all
     :editor: 764ac472-3e1f-4395-9094-2047fb4acf8d
+    :reset: show
     SELECT * FROM Livre WHERE prix < 10 AND prix > 20
     ```
 
@@ -709,6 +735,7 @@ Le nom de l'auteur **contient** Zola
 ```{exec} sql
 :after: sql-jeu
 :editor: ef404ae6-fb04-45b3-adb8-c6763ec95bd9
+:reset: show
 ```
 
 ````{solution}
@@ -723,6 +750,7 @@ select * from jeu where titre like 'Super%';
 ```{exec} sql
 :after: sql-jeu
 :editor: 8100626e-f0f3-4a98-8113-d4cb2dd67c65
+:reset: show
 ```
 
 ````{solution}
@@ -738,6 +766,7 @@ select * from jeu where titre like '%Mario%';
 ```{exec} sql
 :after: sql-jeu
 :editor: 305b9c7f-d4dc-47ee-935e-b3a8f0f754b0
+:reset: show
 ```
 
 ````{solution}
@@ -752,6 +781,7 @@ select titre, studio from jeu where studio like '%o' and prix > 50;
 ```{exec} sql
 :after: sql-jeu
 :editor: 73bae7c3-21de-4ada-8da3-d0129d1362fb
+:reset: show
 ```
 
 ````{solution}
@@ -767,6 +797,7 @@ select * from jeu where genre like '%ure' and note > 9.2;
 ```{exec} sql
 :after: sql-jeu
 :editor: 3a831e83-f38f-468f-8af6-46b4d2255071
+:reset: show
 ```
 
 ````{solution}
@@ -788,6 +819,7 @@ Toujours sur la table `jeu`, écrivez les requêtes suivantes. Elles nécessiten
 ```{exec} sql
 :after: sql-jeu
 :editor: 6e48b780-75a4-4bb7-97c2-ef9e2b97f0b6
+:reset: show
 ```
 
 ````{solution}
@@ -804,6 +836,7 @@ différents.
 ```{exec} sql
 :after: sql-jeu
 :editor: 0c31316d-3bb5-4600-9ec6-fbb31d4af0cb
+:reset: show
 ```
 
 ````{solution}
@@ -818,6 +851,7 @@ select distinct studio from jeu order by studio asc;
 ```{exec} sql
 :after: sql-jeu
 :editor: bb7e8b3a-c289-4386-8739-95aac654a706
+:reset: show
 ```
 
 ````{solution}
@@ -833,6 +867,7 @@ select distinct annee from jeu order by annee desc;
 ```{exec} sql
 :after: sql-jeu
 :editor: 0d80a461-1424-49b8-8169-98f05e29b671
+:reset: show
 ```
 
 ````{solution}
@@ -848,6 +883,7 @@ select titre, note from jeu where genre = 'Aventure' or genre = 'Plateforme' ord
 ```{exec} sql
 :after: sql-jeu
 :editor: 78043a03-05f7-4cd7-86bb-aef0d1b3e039
+:reset: show
 ```
 
 ````{solution}

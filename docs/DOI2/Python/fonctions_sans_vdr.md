@@ -145,6 +145,7 @@ Le code ci-dessous définit 3 fonctions. Il contient également un petit program
 
 ```{exec} python
 :editor: 8bd06c18-f34a-4354-b2a9-21bff0a7dfa4
+:reset: show
 def affiche_content():
     print("😊")
 
@@ -201,6 +202,7 @@ BOOOOOM
 
 ```{exec} python
 :editor: 0227b8dc-903a-40cc-8d7e-36e790c8c51e
+:reset: show
 #Définissez vos fonctions ici
 
 compteur = 10
@@ -237,6 +239,7 @@ Définissez une fonction nommée `calcule_et_affiche_aire_cercle`, paramétrée 
 
 ```{exec} python
 :editor: ae835da7-d2eb-4165-804e-43f829603916
+:reset: show
 #Ecrivez votre code ici
 
 ```
@@ -269,6 +272,7 @@ Définissez une fonction nommée `affiche_prévision_météo` paramétrée par u
 Appelez finalement cette fonction pour afficher les prévisions pour une température de 27 °C et une pression de 1011 hPa, puis pour 15 °C et 990 hPa.
 ```{exec} python
 :editor: fb686542-d77d-4ef5-9393-eee131e686c8
+:reset: show
 #Ecrivez votre code ici
 
 ```
@@ -296,6 +300,7 @@ La fonction `affiche_livret` définie ci-dessous permet d'afficher le livret de 
 
 ```{exec} python
 :editor: 5b2cb115-217b-4e72-8ad3-e4beaced781a
+:reset: show
 def affiche_livret(n):
     print("Affichage du livret de", n)
     i = 2

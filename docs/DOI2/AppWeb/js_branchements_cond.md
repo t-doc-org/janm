@@ -56,6 +56,7 @@ Vous pouvez tester le code ci-dessous :
 
 ```{exec} html
 :editor: 019f01a0-0100-7100-8100-000000000100
+:reset: show
 :style: max-height: 16rem;
 :output-style: height: 0;
 <!DOCTYPE html>
@@ -141,6 +142,7 @@ if (t < 0) {
 
 ```{exec} html
 :editor: 019f01a0-0101-7101-8101-000000000101
+:reset: show
 :style: max-height: 20rem;
 :output-style: height: 0;
 <!DOCTYPE html>
@@ -174,6 +176,7 @@ de vin :
 
 ```{exec} html
 :editor: 019f01a0-0102-7102-8102-000000000102
+:reset: show
 :style: max-height: 24rem;
 :output-style: height: 0;
 <!DOCTYPE html>
@@ -212,6 +215,7 @@ Corrigez chaque code puis cliquez sur "Play".
 
 1.  ```{exec} html
     :editor: 019f01a0-0103-7103-8103-000000000103
+    :reset: show
     :style: max-height: 14rem;
     :output-style: height: 0;
     <!DOCTYPE html>
@@ -227,6 +231,7 @@ Corrigez chaque code puis cliquez sur "Play".
 
 2.  ```{exec} html
     :editor: 019f01a0-0104-7104-8104-000000000104
+    :reset: show
     :style: max-height: 16rem;
     :output-style: height: 0;
     <!DOCTYPE html>
@@ -242,6 +247,7 @@ Corrigez chaque code puis cliquez sur "Play".
 
 3.  ```{exec} html
     :editor: 019f01a0-0105-7105-8105-000000000105
+    :reset: show
     :style: max-height: 16rem;
     :output-style: height: 0;
     <!DOCTYPE html>
@@ -259,6 +265,7 @@ Corrigez chaque code puis cliquez sur "Play".
 
 4.  ```{exec} html
     :editor: 019f01a0-0106-7106-8106-000000000106
+    :reset: show
     :style: max-height: 16rem;
     :output-style: height: 0;
     <!DOCTYPE html>
@@ -274,6 +281,7 @@ Corrigez chaque code puis cliquez sur "Play".
 
 5.  ```{exec} html
     :editor: 019f01a0-0107-7107-8107-000000000107
+    :reset: show
     :style: max-height: 16rem;
     :output-style: height: 0;
     <!DOCTYPE html>
@@ -363,6 +371,7 @@ ERREUR : nombre négatif invalide
 
 ```{exec} html
 :editor: 019f01a0-0109-7109-8109-000000000109
+:reset: show
 :style: max-height: 16rem;
 :output-style: height: 0;
 <!DOCTYPE html>
@@ -402,6 +411,7 @@ Sinon
 
 ```{exec} html
 :editor: 019f01a0-010a-710a-810a-00000000010a
+:reset: show
 :style: max-height: 20rem;
 :output-style: height: 0;
 <!DOCTYPE html>
@@ -453,6 +463,7 @@ Sinon
 
 ```{exec} html
 :editor: 019f01a0-010c-710c-810c-00000000010c
+:reset: show
 :style: max-height: 18rem;
 :output-style: height: 0;
 <!DOCTYPE html>

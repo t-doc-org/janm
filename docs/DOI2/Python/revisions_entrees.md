@@ -43,17 +43,20 @@ Chacun des programmes suivants comporte au moins une erreur. Parfois, cette erre
 Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement et affichent un résultat logique.
 1.  ```{exec} python
     :editor:
+    :reset: show
     input("Comment t'appelles-tu ?")
     print("Bonjour", prénom)
     ```
 2.  ```{exec} python
     :editor:
+    :reset: show
     ville = input(Où habites-tu)
     print("Moi aussi j'habite à", ville, "!")
     ```
 
 3.  ```{exec} python
     :editor:
+    :reset: show
     année_collège = input("En quelle année du collège es-tu ?")
     print("Encore", 4 - année_collège, " an(s) avant d'avoir ta matu !")
     ```
@@ -61,6 +64,7 @@ Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement 
 
 4.  ```{exec} python
     :editor:
+    :reset: show
     #Essayez avec la note 4.5
     note = int(input("Quelle est ta dernière note en informatique ?"))
     print("Ta dernière note d'informatique est", note)
@@ -108,6 +112,7 @@ Je vois que tu habites à {afficher le lieu}.
 
 ```{exec} python
 :editor: 019a2067-e21e-723c-a1bc-8c8b3c5e98cb
+:reset: show
 #Ecrivez votre code ici
 
 ```
@@ -129,6 +134,7 @@ Complétez ce programme permettant de calculer l'aire et le périmètre d'un rec
 
 ```{exec} python
 :editor: e35ab3c5-b735-4fc5-b20d-0b261633aa15
+:reset: show
 # Complétez le programme
 largeur = input()
 longueur = input()
@@ -174,6 +180,7 @@ Vous pouvez vérifier votre programme en contrôlant que `60.2`°F valent bien `
 
 ```{exec} python
 :editor: 019a2068-49bb-7fcb-9342-d30ee491fdec
+:reset: show
 #Ecrivez votre code ici
 
 ```
@@ -201,6 +208,7 @@ Vous avez besoin de :
 
 ```{exec} python
 :editor: 019a2068-aaef-7529-9f20-4107fe10114e
+:reset: show
 nb_oeufs = 2
 nb_citrons = 3
 kg_farine = 0.2

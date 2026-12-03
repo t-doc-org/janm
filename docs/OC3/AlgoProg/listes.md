@@ -382,6 +382,7 @@ Chacun des programmes suivants comporte au moins une erreur. Parfois, cette erre
 Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement et affichent un résultat logique.
 1.  ```{exec} python
     :editor:
+    :reset: show
     sac = [] #Définit une liste vide
     objet = input("Quel objet veux-tu mettre dans ton sac ?")
     while objet != "STOP":
@@ -392,6 +393,7 @@ Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement 
 
 2.  ```{exec} python
     :editor:
+    :reset: show
     #Retire tous les 0 de la liste
     bits = [1, 0, 1, 1, 0, 1, 0] #Ne pas toucher à cette ligne
     bits.remove(0)
@@ -400,6 +402,7 @@ Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement 
 
 3.  ```{exec} python
     :editor:
+    :reset: show
     #Affiche la liste des tâches à faire avec le texte TODO avant chaque tâche
     todo = ["Réviser math", "Devoir de français", "Apprendre Scedryk par coeur"]
     for tâche in todo:
@@ -408,6 +411,7 @@ Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement 
 
 4.  ```{exec} python
     :editor:
+    :reset: show
     votes = ["oui", "non", "non", "oui", "oui", "non", "non", "oui", "non", "oui", "oui"]
     oui = 0
     non = 0
@@ -427,6 +431,7 @@ Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement 
 
 5.  ```{exec} python
     :editor:
+    :reset: show
     #Affiche les nombres de 1 à 10
     for i in range(10):
         print(i)
@@ -434,6 +439,7 @@ Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement 
 
 6.  ```{exec} python
     :editor:
+    :reset: show
     #Compte combien de fois un nombre est suivi d'un nombre plus grand
     nombres = [4, 9, 2, 7, 7, 10]
     compteur = 0
@@ -532,6 +538,7 @@ des codes postaux est simplement affichée.
 
 ```{exec} python
 :editor: 01a162e5-bab0-749d-8a46-526f0c40a9ef
+:reset: show
 # Complétez le programme
 codes_postaux = []
 code_postal = int(input("Entre un code postal: "))
@@ -565,6 +572,7 @@ La liste ci-dessous contient toutes les notes d'un bulletin. Avec cette liste, c
 
 ```{exec} python
 :editor: 01a162e5-bab6-718f-ab31-3cd0fe11bd3f
+:reset: show
 notes = [3.6, 5.7, 3.6, 5.8, 2.2, 5.2, 2.4, 4.6, 2.8, 3.6, 3.8, 4.1]
 
 # Complétez le programme à partir de là
@@ -613,6 +621,7 @@ c'est-à-dire si chaque élément est plus petit ou égal à celui qui le suit. 
 
 ```{exec} python
 :editor: 01a16300-2597-7e54-88d8-da38ff3a9ade
+:reset: show
 nombres = [2, 5, 5, 8, 13, 21]    # triée
 #nombres = [2, 5, 4, 8, 13, 21]   # pas triée
 #nombres = [21, 13, 8, 5, 2]      # pas triée
@@ -654,6 +663,7 @@ parcourt les index **en partant de la fin**. Le programme doit afficher :
 
 ```{exec} python
 :editor: 01a16300-259a-75db-a254-678c95f0724d
+:reset: show
 podium = ["Or", "Argent", "Bronze"]
 inverse = []
 

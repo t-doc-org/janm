@@ -17,6 +17,7 @@ ERREUR
 
 ```{exec} python
 :editor: 0198ccfb-65ca-7379-889c-bb4d2dcb8747
+:reset: show
 #Ecrivez votre code ici
 
 ```
@@ -71,6 +72,7 @@ Bravo !
 
 ```{exec} python
 :editor: 0198ccfe-009d-7640-83e7-8ea3f0c00d5d
+:reset: show
 #Ecrivez votre code ici
 
 ```
@@ -127,6 +129,7 @@ conversion_argent(4560, "GBP")
 
 ```{exec} python
 :editor: 744a4bb2-8602-4b0e-bd41-bb0b6465a370
+:reset: show
 #Ecrivez votre code ici
 
 ```

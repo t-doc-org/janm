@@ -171,6 +171,7 @@ Chacun des programmes suivants comporte au moins une erreur. Parfois, cette erre
 Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement et affichent un résultat logique.
 1.  ```{exec} python
     :editor:
+    :reset: show
     collège = input("Dans quel collège es-tu ?")
     if collège = STX:
         print("Tu es dans le meilleur collège !")
@@ -179,6 +180,7 @@ Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement 
 
 2.  ```{exec} python
     :editor:
+    :reset: show
     âge = int(input("Quel âge as-tu ?"))
     if âge < 18:
     print("Tu es majeur")
@@ -187,6 +189,7 @@ Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement 
     ```
 3.  ```{exec} python
     :editor:
+    :reset: show
     moyenne = float(input("Quelle moyenne principale as-tu ?"))
     if moyenne < 4
         print("Tu n'es pas promu")
@@ -197,6 +200,7 @@ Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement 
 
 4.  ```{exec} python
     :editor:
+    :reset: show
     nombre = float(input("Entre un nombre"))
     
     if nombre > 0:
@@ -210,6 +214,7 @@ Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement 
 
 5.  ```{exec} python
     :editor:
+    :reset: show
     métier = input("Quel est ton métier ?")
     
     if métier == "étudiant" or "étudiante":
@@ -220,6 +225,7 @@ Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement 
 
 6.  ```{exec} python
     :editor:
+    :reset: show
     note = float(input("Quelle est ta dernière note en informatique"))
     
     if note >= 1 and <= 6:
@@ -313,6 +319,7 @@ Commande confirmée pour 1x pizza hawaï
 
 ```{exec} python
 :editor: 019a2069-77aa-7897-8f50-62e2d0809548
+:reset: show
 pizza = input("Quelle pizza souhaitez-vous commander ?")
 #Complétez le code ici
 
@@ -346,6 +353,7 @@ ERREUR : nombre négatif invalide
 
 ```{exec} python
 :editor: 019a2069-e5bd-7ccc-a54e-77e86a843972
+:reset: show
 #Ecrivez votre code ici
 
 ```
@@ -380,6 +388,7 @@ Sinon
 
 ```{exec} python
 :editor: 019a206b-c0b2-732f-95ab-059ce3ee4586
+:reset: show
 météo =
 
 print("Prenez un parapluie")
@@ -428,6 +437,7 @@ Pour une solution optimale, essayez de n'utiliser qu'une seule fois la fonction 
 
 ```{exec} python
 :editor: 019a206c-44fe-77a4-862b-774dba18dc38
+:reset: show
 # Écrivez votre code ici
 
 ```
@@ -470,6 +480,7 @@ Sinon
 
 ```{exec} python
 :editor: 019a20e1-5c6a-77e4-a99f-e4f6386ef545
+:reset: show
 participation = input("Veux-tu répondre à mon quiz ?")
 #Complétez le code ici
 
@@ -499,6 +510,7 @@ Le programme ci-dessous demande 3 notes à l'utilisateur. Complétez-le de mani�
 
 ```{exec} python
 :editor: 019a206c-816e-74a4-8c0d-52340deef916
+:reset: show
 math = float(input("Quelle est ta note de math ?"))
 français = float(input("Quelle est ta note de français ?"))
 allemand = float(input("Quelle est ta note d'allemand ?"))
@@ -560,6 +572,7 @@ Le prix final est 50.0 CHF
 
 ```{exec} python
 :editor: 019a206c-9594-72e9-abb6-4f7e00f63a3e
+:reset: show
 # Écrivez votre code ici
 
 ```

@@ -119,6 +119,7 @@ Ajoute du texte sur l'image.
 :after: fonctions_dessin_svg
 :then: rendu
 :editor: a72b3183-cb55-400c-8016-4317ee41ace5
+:reset: show
 creation_image(600, 400, "#CCFFFF")
 
 rectangle(100, 200, 150, 150, "#F7E4E1", "black")
@@ -136,6 +137,7 @@ rectangle(100, 200, 150, 150, "#F7E4E1", "black")
 :after: fonctions_dessin_svg
 :then: rendu
 :editor: 458d80f5-a896-4ce7-a45a-8ce188c546cc
+:reset: show
 def maison(x, y):
   rectangle(x, y, 150, 150, "gray", "black")
   triangle((x, y), (x+150, y), (x+80, y-100), "brown")
@@ -157,6 +159,7 @@ creation_image(600, 400, "#f0ffffff")
 :after: fonctions_dessin_svg
 :then: rendu
 :editor: bd1d954d-9db5-4f5e-961c-cbc12e319d83
+:reset: show
 creation_image(900, 900, "black")
 
 cercle(150, 150, 100, "yellow")
@@ -174,6 +177,7 @@ Le code ci-dessous permet de dessiner des cercles les uns à côtés des autres
 :after: fonctions_dessin_svg
 :then: rendu
 :editor: 65189273-0a76-4857-b0fd-cd2e489f6f5b
+:reset: show
 creation_image(600, 100, "black")
 
 position_x = 25

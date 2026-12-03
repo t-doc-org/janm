@@ -80,6 +80,7 @@ observer le résultat dans la zone de sortie.
 
 ```{exec} html
 :editor: 019f01a0-0001-7a01-8001-000000000001
+:reset: show
 :style: max-height: 15rem;
 :output-style: height: 0;
 <!DOCTYPE html>
@@ -106,6 +107,7 @@ Corrigez chacun de ces codes dans l'éditeur puis cliquez sur "Play".
 
 1.  ```{exec} html
         :editor: 019f01a0-0004-7a04-8004-000000000004
+        :reset: show
     :style: max-height: 12rem;
     :output-style: height: 0;
     <!DOCTYPE html>
@@ -117,6 +119,7 @@ Corrigez chacun de ces codes dans l'éditeur puis cliquez sur "Play".
 
 2.  ```{exec} html
         :editor: 019f01a0-0006-7a06-8006-000000000006
+        :reset: show
     :style: max-height: 14rem;
     :output-style: height: 0;
     <!DOCTYPE html>
@@ -130,6 +133,7 @@ Corrigez chacun de ces codes dans l'éditeur puis cliquez sur "Play".
 
 3.  ```{exec} html
         :editor: 019f01a0-0007-7a07-8007-000000000007
+        :reset: show
     :style: max-height: 14rem;
     :output-style: height: 0;
     <!DOCTYPE html>
@@ -143,6 +147,7 @@ Corrigez chacun de ces codes dans l'éditeur puis cliquez sur "Play".
 
 4.  ```{exec} html
         :editor: 019f01a0-0008-7a08-8008-000000000008
+        :reset: show
     :style: max-height: 14rem;
     :output-style: height: 0;
     <!DOCTYPE html>
@@ -156,6 +161,7 @@ Corrigez chacun de ces codes dans l'éditeur puis cliquez sur "Play".
 
 5.  ```{exec} html
         :editor: 019f01a0-0009-7a09-8009-000000000009
+        :reset: show
     :style: max-height: 12rem;
     :output-style: height: 0;
     <!DOCTYPE html>
@@ -235,6 +241,7 @@ Revenu annuel : 1752 CHF
 
 ```{exec} html
 :editor: 019f01a0-000e-7a0e-800e-00000000000e
+:reset: show
 :style: max-height: 20rem;
 :output-style: height: 0;
 <!DOCTYPE html>

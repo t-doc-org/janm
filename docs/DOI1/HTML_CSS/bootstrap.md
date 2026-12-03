@@ -235,6 +235,7 @@ problème, puis corrigez-le.
 
 ```{exec} html
 :editor: b7f1c2a3-0001-4aaa-9bbb-a10000000001
+:reset: show
 :style: height: 20rem;
 :output-style: height: 12rem;
 <!DOCTYPE html>
@@ -264,6 +265,7 @@ colonne (`col`) ne se place correctement que si elle est à l'intérieur d'une l
 ```{exec} html
 :when: load click
 :editor:
+:reset: show
 :style: height: 20rem;
 :output-style: height: 12rem;
 <!DOCTYPE html>
@@ -298,6 +300,7 @@ colonnes manquantes** sur le même modèle (utilisez les images
 
 ```{exec} html
 :editor: b7f1c2a3-0002-4aaa-9bbb-a10000000002
+:reset: show
 :style: height: 26rem;
 :output-style: height: 18rem;
 <!DOCTYPE html>
@@ -328,6 +331,7 @@ colonnes manquantes** sur le même modèle (utilisez les images
 ```{exec} html
 :when: load click
 :editor:
+:reset: show
 :style: height: 26rem;
 :output-style: height: 18rem;
 <!DOCTYPE html>
@@ -379,6 +383,7 @@ N'ajoutez que des `div` : ne modifiez pas les autres balises.
 
 ```{exec} html
 :editor: b7f1c2a3-0003-4aaa-9bbb-a10000000003
+:reset: show
 :style: height: 26rem;
 :output-style: height: 18rem;
 <!DOCTYPE html>
@@ -410,6 +415,7 @@ N'ajoutez que des `div` : ne modifiez pas les autres balises.
 ```{exec} html
 :when: load click
 :editor:
+:reset: show
 :style: height: 30rem;
 :output-style: height: 20rem;
 <!DOCTYPE html>

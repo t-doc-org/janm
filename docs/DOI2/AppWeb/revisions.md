@@ -78,6 +78,7 @@ Corrigez-les puis cliquez sur « Play ».
 
 1.  ```{exec} html
     :editor: 019f01a0-0b01-7b01-8b01-000000000b01
+    :reset: show
     :style: max-height: 12rem;
     :output-style: height: 0;
     <!DOCTYPE html>
@@ -89,6 +90,7 @@ Corrigez-les puis cliquez sur « Play ».
 
 2.  ```{exec} html
     :editor: 019f01a0-0b02-7b02-8b02-000000000b02
+    :reset: show
     :style: max-height: 14rem;
     :output-style: height: 0;
     <!DOCTYPE html>
@@ -182,6 +184,7 @@ Python. Corrigez-les.
 
 1.  ```{exec} html
     :editor: 019f01a0-0b03-7b03-8b03-000000000b03
+    :reset: show
     :style: max-height: 16rem;
     :output-style: height: 0;
     <!DOCTYPE html>
@@ -195,6 +198,7 @@ Python. Corrigez-les.
 
 2.  ```{exec} html
     :editor: 019f01a0-0b04-7b04-8b04-000000000b04
+    :reset: show
     :style: max-height: 18rem;
     :output-style: height: 0;
     <!DOCTYPE html>
@@ -212,6 +216,7 @@ Python. Corrigez-les.
 
 3.  ```{exec} html
     :editor: 019f01a0-0b05-7b05-8b05-000000000b05
+    :reset: show
     :style: max-height: 16rem;
     :output-style: height: 0;
     <!DOCTYPE html>
@@ -227,6 +232,7 @@ Python. Corrigez-les.
 
 4.  ```{exec} html
     :editor: 019f01a0-0b06-7b06-8b06-000000000b06
+    :reset: show
     :style: max-height: 16rem;
     :output-style: height: 0;
     <!DOCTYPE html>
@@ -273,6 +279,7 @@ Le programme doit afficher `15`.
 
 ```{exec} html
 :editor: 019f01a0-0b07-7b07-8b07-000000000b07
+:reset: show
 :style: max-height: 18rem;
 :output-style: height: 4rem;
 <!DOCTYPE html>
@@ -312,6 +319,7 @@ Bienvenue Bob !
 
 ```{exec} html
 :editor: 019f01a0-0b08-7b08-8b08-000000000b08
+:reset: show
 :style: max-height: 18rem;
 :output-style: height: 4rem;
 <!DOCTYPE html>
@@ -344,6 +352,7 @@ Complétez le script pour que le titre affiche `"Révisions"` à la place de
 
 ```{exec} html
 :editor: 019f01a0-0b09-7b09-8b09-000000000b09
+:reset: show
 :style: max-height: 18rem;
 <!DOCTYPE html>
 <html><body>
@@ -372,6 +381,7 @@ paragraphe affiche `"Bonjour"` en **bleu**.
 
 ```{exec} html
 :editor: 019f01a0-0b0a-7b0a-8b0a-000000000b0a
+:reset: show
 :style: max-height: 18rem;
 <!DOCTYPE html>
 <html><body>
@@ -406,6 +416,7 @@ Complétez le programme pour qu'un clic sur le bouton augmente le compteur de 1.
 
 ```{exec} html
 :editor: 019f01a0-0b0b-7b0b-8b0b-000000000b0b
+:reset: show
 :style: max-height: 22rem;
 <!DOCTYPE html>
 <html><body>
@@ -450,6 +461,7 @@ place.
 
 ```{exec} html
 :editor: 019f01a0-0b0c-7b0c-8b0c-000000000b0c
+:reset: show
 :style: max-height: 26rem;
 <!DOCTYPE html>
 <html><body>

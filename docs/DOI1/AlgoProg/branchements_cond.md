@@ -135,6 +135,7 @@ Si a est plus petit que 0 alors
 
 ```{exec} python
 :editor: f0cd9039-aa2a-4a6e-a855-ad51d4cd557e
+:reset: show
 a = float(input("Entrez un nombre positif: "))
 # Complétez le programme ici
 ```
@@ -164,6 +165,7 @@ Commande confirmée pour 1x pizza hawaï
 
 ```{exec} python
 :editor: 01989dc2-0cf9-79ad-8aa4-01ea1afe17d1
+:reset: show
 pizza = input("Quelle pizza souhaitez-vous commander ?")
 #Complétez le code ici
 
@@ -187,6 +189,7 @@ Le programme suivant est censé contrôler si un utilisateur est majeur ou non. 
 
 ```{exec} python
 :editor: 01989dd1-7d73-75cf-9833-596e6bacc179
+:reset: show
 age = input("Quel âge avez-vous ?")
 if age > 18
 print("Vous êtes mineur")
@@ -226,6 +229,7 @@ ERREUR : nombre négatif invalide
 
 ```{exec} python
 :editor: 01989dd6-ecd5-7800-b86f-bb8691f22a4c
+:reset: show
 #Ecrivez votre code ici
 
 ```
@@ -312,6 +316,7 @@ Sinon
 
 ```{exec} python
 :editor: 49f2047d-751c-42d6-8832-40953fa8db92
+:reset: show
 a = 
 if  :
 
@@ -351,6 +356,7 @@ Si un autre prénom est donné au programme, le message `"Je ne connais pas la s
 
 ```{exec} python
 :editor: 01989dee-f437-7c55-9c32-35d5ba945223
+:reset: show
 #Ecrivez votre code ici
 
 ```
@@ -382,6 +388,7 @@ l'utilisateur. Mais il contient une erreur par ligne, trouvez-les et corrigez-le
 
 ```{exec} python
 :editor: 55bcea11-979f-43f8-8d1c-46f102e56b2b
+:reset: show
 age = input("Quel âge as-tu? ")
 if age > 18:
 print("Tu payes le tarif enfant.")
@@ -423,6 +430,7 @@ Pour une personne de 16 ans, le prix à payer est de 22 francs.
 
 ```{exec} python
 :editor: a7451ba3-2bd7-46f5-a2c6-1ab83c16c970
+:reset: show
 # Écrivez votre code ici
 
 ```
@@ -451,6 +459,7 @@ Complétez les `...` dans le programme suivant pour que les textes soient affich
 ```{exec} python
 :caption: Programme 1
 :editor: 01989e05-3e0a-7791-b81a-f682bca28f18
+:reset: show
 a = float(input("Entrez un 1er nombre positif"))
 b = float(input("Entrez un 2ème nombre positif"))
 
@@ -463,6 +472,7 @@ else:
 ```{exec} python
 :caption: Programme 2
 :editor: 01989e07-1982-7581-9d72-e303f42c6858
+:reset: show
 a = float(input("Entrez un 1er nombre positif"))
 b = float(input("Entrez un 2ème nombre positif"))
 
@@ -515,6 +525,7 @@ Vous avez fait une note insuffisante
 
 ```{exec} python
 :editor: 55b24642-54c7-41f6-9b08-453cb5053dd4
+:reset: show
 note = float(input("Quelle note avez-vous fait ?"))
 #Complétez le code ici
 
@@ -570,6 +581,7 @@ Le prix final est 50.0 CHF
 
 ```{exec} python
 :editor: 01989e00-b26f-7be2-941c-767923a735ea
+:reset: show
 # Écrivez votre code ici
 
 ```

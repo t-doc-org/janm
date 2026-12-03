@@ -89,6 +89,7 @@ Le programme ci-dessous demande une couleur de l'arc-en-ciel à l'utilisateur. S
 
 ```{exec} python
 :editor: 8d882558-5e69-491c-a921-cd6847e6d127
+:reset: show
 couleur = input("Entre une couleur de l'arc-en-ciel")
 couleurs_arc_en_ciel = ["rouge", "orange", "jaune", "vert", "bleu", "indigo", "violet"]
 
@@ -116,6 +117,7 @@ Le programme ci-dessous recherche les noms de toutes les pizzas de la base de do
 :after: pizzeria
 :linenos:
 :editor: 470e4e5e-6c65-46ba-a812-c18b7b254ee6
+:reset: show
 pizzas = execute_sql("SELECT nom from Pizza")
 
 # Complétez le programme à partir de là
@@ -154,6 +156,7 @@ Utilisez pour cela la notation `if ... in ...` quand cela est pertinent.
 
 ```{exec} python
 :editor: 21b10226-a456-4ab1-b04d-df9cef3aaf81
+:reset: show
 véhicule = input("Quel moyen de locomotion utilises-tu pour te rendre au travail ?")
 
 # Complétez le programme à partir de là
@@ -192,6 +195,7 @@ ligne nord, ou s'il ne peut pas se rendre à sa destination.
 
 ```{exec} python
 :editor: e77565d0-b927-412b-b3e5-e6e7e8a00c72
+:reset: show
 destination = input("Où veux-tu aller: ")
 
 ligne_nord = ["Châtelet", "Opéra", "République", "Bastille"]
@@ -233,6 +237,7 @@ des codes postaux est simplement affichée.
 
 ```{exec} python
 :editor: 61ad2b94-75ec-449a-9bb9-a9f5691fe626
+:reset: show
 # Complétez le programme
 codes_postaux = []
 code_postal = int(input("Entre un code postal: "))

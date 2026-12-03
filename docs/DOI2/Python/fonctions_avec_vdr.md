@@ -215,6 +215,7 @@ Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement 
 1.  ```{exec} python
     :linenos:
     :editor: 25bc7166-7fd7-446e-8ae1-e5b19450f1ce
+    :reset: show
     def périmètre_carré(côté):
         périmètre = côté * 4
         print(périmètre)
@@ -228,6 +229,7 @@ Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement 
 2.  ```{exec} python
     :linenos:
     :editor: 22cad6a7-ebfc-4632-b2df-086bd2b76ece
+    :reset: show
     def maximum(liste):
         maximum = -99999
         for n in liste:
@@ -242,6 +244,7 @@ Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement 
 
 3.  ```{exec} python
     :editor: fb55007c-246a-464b-9410-c4433be0c0f8
+    :reset: show
     def applique_réduction(prix, code):
         if code == "STX":
             return prix * 0.8
@@ -262,6 +265,7 @@ Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement 
 
 4.  ```{exec} python
     :editor: 1f050de4-e7e7-40d4-b3bf-6fe948d6db43
+    :reset: show
     def ajoute_s(mot, nombre):
         if nombre > 1:
             mot + "s"
@@ -345,6 +349,7 @@ Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement 
 La fonction ci-dessous permet de calculer et de retourner le périmètre d'un cercle. Appelez cette fonction 2x en récupérant la valeur de retour pour déterminer le périmètre total d'un cercle de rayon 3 et de rayon 5
 ```{exec} python
 :editor: b26eb950-7938-4664-ba62-e7de3b0860e5
+:reset: show
 def périmètre_cercle(rayon):
     périmètre = 2 * 3.14159 * rayon
     return périmètre
@@ -370,6 +375,7 @@ Le code ci-dessous fait appel à une fonction calculant et retournant un prix r�
 
 ```{exec} python
 :editor: 27b156f5-3d04-41af-b2ed-20a0a8adbf5e
+:reset: show
 
 prix = 56
 prix_réduit = réduction_20(prix)
@@ -402,6 +408,7 @@ Si les deux sanctions sont pareilles, votre programme affichera en plus : `Deux 
 
 ```{exec} python
 :editor: bd778a87-0aed-4285-b0de-519b3aef5d48
+:reset: show
 
 def sanctions_STX(n_retards, n_absences_inj):
 
@@ -443,6 +450,7 @@ pizzas et la quantité moyenne commandée dans la base de données de la pizzeri
 ```{exec} python
 :after: pizzeria
 :editor: 019a7c31-4d02-7f18-9a5e-2c6d41b0e5aa
+:reset: show
 def moyenne(liste):
     # Complétez le corps de la fonction
 

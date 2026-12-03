@@ -121,6 +121,7 @@ Les valeurs de type `TEXT` et `DATE` doivent être entre guillemets simples, et 
 :name: sql-livre-insert1
 :then: sql-livre-select
 :editor:
+:reset: show
 INSERT INTO Livre(titre, auteur, date_pub, numero_isbn, prix)
 VALUES ('La Vérité sur l`Affaire Harry Québert', 'Joël Dicker', '2012-03-01', 9782877068161, 23.95);
 ```
@@ -133,6 +134,7 @@ Lorsqu'on insère des données dans une table contenant une clef primaire qui a 
 :name: sql-user-insert1
 :then: sql-user-select
 :editor:
+:reset: show
 INSERT INTO Utilisateur(nom, prenom, role) VALUES ('Jan', 'Maxime', 'enseignant');
 
 INSERT INTO Utilisateur(nom, prenom, role) VALUES ('Queloz', 'Aurélien', 'élève');
@@ -333,6 +335,7 @@ SELECT * FROM Eleve;
 
 1.  ```{exec} sql
     :editor: 08c3bb91-657c-4da2-9ea2-18d7b8cab7c2
+    :reset: show
     :then: select-fix-ville
     CREATE TABLE Ville (
         nom TEXT,
@@ -343,6 +346,7 @@ SELECT * FROM Eleve;
 
 2.  ```{exec} sql
     :editor: 6f303eab-26b6-4c02-b63b-cbf3efca808d
+    :reset: show
     :then: select-fix-pays
     CREATE TABLE Pays (
         nom TEXT,
@@ -354,6 +358,7 @@ SELECT * FROM Eleve;
 
 3.  ```{exec} sql
     :editor: 245f5834-59b4-4589-97d8-d517923fe254
+    :reset: show
     :then: select-fix-jeu
     CREATE TABLE Jeu (
         titre TEXT,
@@ -365,6 +370,7 @@ SELECT * FROM Eleve;
 
 4.  ```{exec} sql
     :editor: 49deaca9-1f65-4c93-8854-275950b52f5c
+    :reset: show
     :then: select-fix-film
     CREATE TABLE Film (
         titre TEXT,
@@ -377,6 +383,7 @@ SELECT * FROM Eleve;
 
 5.  ```{exec} sql
     :editor: 2ae20379-1c15-402f-8617-45587544d342
+    :reset: show
     :then: select-fix-eleve
     CREATE TABLE Eleve (
         nom TEXT,
@@ -478,6 +485,7 @@ select * from Evaluation;
 
 ```{exec} sql
 :editor: 01990f75-6c5a-77ca-ba13-01db7dc18b40
+:reset: show
 :then: select-evaluation
 :name: eleve-create-evaluation
 ```
@@ -505,6 +513,7 @@ Ajoutez 2 évaluations dans la table créée dans la partie A :
 
 ```{exec} sql
 :editor: 01991a0b-4cae-728e-9744-5f011ed08d3a
+:reset: show
 :after: eleve-create-evaluation
 :then: select-evaluation
 ```
@@ -564,6 +573,7 @@ lignes** à écrire. Remplacez les `...` par le code correct.
 
 ```{exec} sql
 :editor: e55f5789-2934-4006-ba31-b331200b29d6
+:reset: show
 :name: musique-album
 :after: musique-artiste
 :then: musique-album-select
@@ -620,6 +630,7 @@ Ajoutez maintenant vous-même l'album *Multitude* de Stromae, sorti en 2022 et c
 
 ```{exec} sql
 :editor: ebdb9456-f026-4a05-b7d8-63dc742ccee1
+:reset: show
 :after: musique-album-insert
 :then: musique-album-select
 ```
@@ -756,6 +767,7 @@ Le schéma relationnel ci-dessous décrit une base de données d'équipes de foo
 Commencez par écrire, ci-dessous, la requête permettant de créer la table `Equipe`.
 ```{exec} sql
 :editor: 01992e22-d137-7c9a-8f7b-9f623bdab7b8
+:reset: show
 :name: eleve-create-equipe
 :then: select-equipe
 ```
@@ -802,6 +814,7 @@ Créez maintenant la table `Joueur`. N'oubliez pas de référencer la clef étra
 
 ```{exec} sql
 :editor: 01992e30-d3cb-77c7-a4bb-09cb857dbe00
+:reset: show
 :name: eleve-create-joueur
 :after: insert-equipe
 :then: select-joueur
@@ -868,6 +881,7 @@ Ajoutez maintenant 3 nouveaux joueurs dans cette base de données.
 Grâce au `AUTOINCREMENT`, ces joueurs devraient avoir **automatiquement** les `id_joueur` 1, 2, 3.
  ```{exec} sql
 :editor: 01992e4a-8378-79be-a44a-551312f61caa
+:reset: show
 :after: pragma-ce
 :then: select-joueur
 
@@ -904,6 +918,7 @@ Commencez par écrire, ci-dessous, la requête permettant de créer la table `Ed
 
 ```{exec} sql
 :editor: 6df5ff6c-1a8a-4bdc-9dbf-c6dfa1ba24c1
+:reset: show
 :name: eleve-create-editeur
 :then: select-editeur
 ```
@@ -946,6 +961,7 @@ Créez maintenant la table `Manga`. N'oubliez pas de référencer la clef étran
 
 ```{exec} sql
 :editor: b17d2a7f-3897-4694-bcec-98983127be46
+:reset: show
 :name: eleve-create-manga
 :after: insert-editeur
 :then: select-manga
@@ -1011,6 +1027,7 @@ Grâce au `AUTOINCREMENT`, les éditeurs Glénat, Kana et Kazé ont reçu **auto
 
 ```{exec} sql
 :editor: c5e2657d-92f2-4e54-b03d-8ea36efa458e
+:reset: show
 :after: pragma-manga
 :then: select-manga
 ```

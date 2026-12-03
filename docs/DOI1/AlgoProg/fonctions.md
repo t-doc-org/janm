@@ -117,6 +117,7 @@ Le code ci-dessous définit 3 fonctions. Il contient également un petit program
 
 ```{exec} python
 :editor: 0198c246-69e1-7971-8a36-58b4ba567824
+:reset: show
 def affiche_content():
     print("😊")
 
@@ -173,6 +174,7 @@ BOOOOOM
 
 ```{exec} python
 :editor: 0198c25d-378e-7564-bd1f-f0e57f4c9b57
+:reset: show
 #Définissez vos fonctions ici
 
 compteur = 10
@@ -207,6 +209,7 @@ Définissez une fonction nommée `calcule_et_affiche_aire_cercle`, paramétrée 
 
 ```{exec} python
 :editor: 0198c266-96d0-7d6d-bb24-aec73a93ca8f
+:reset: show
 #Ecrivez votre code ici
 
 ```
@@ -239,6 +242,7 @@ Définissez une fonction nommée `affiche_prévision_météo` paramétrée par u
 Appelez finalement cette fonction pour afficher les prévisions pour un température de 27°C une pression de 1011 hPa, puis pour 15°C et 990 hPa
 ```{exec} python
 :editor: 0198c270-9e16-72e4-a5a6-66ce31774e75
+:reset: show
 #Ecrivez votre code ici
 
 ```
@@ -265,6 +269,7 @@ La fonction `affiche_livret` définie ci-dessous permet d'afficher le livret de 
 
 ```{exec} python
 :editor: 0198c283-c568-7431-8382-38dd0494b66f
+:reset: show
 def affiche_livret(n):
     print("Affichage du livret de", n)
     i = 2
@@ -296,6 +301,7 @@ Définissez une fonction `quiz` prenant en paramètre une question et sa répons
 
 ```{exec} python
 :editor: 0198c2d0-be13-7af7-a996-c6e576502300
+:reset: show
 #Définissez la fonction ici
 
 quiz("Quel est le meilleur collège de Suisse ?", "STX")
@@ -335,6 +341,7 @@ IMPOSSIBLE
 
 ```{exec} python
 :editor: 687cf93e-55fc-46f7-9343-27c38cc5dbb6
+:reset: show
 from ... import ...
 ```
 
@@ -363,6 +370,7 @@ En appliquant une racine carrée des deux côtés, on obtient que l'hypothénuse
 1. Ecrivez un programme Python demandant à l'utilisateur les côtés $a$ et $b$ d'un triangle, puis affichant l'hypothénuse.
 ```{exec} python
 :editor: f2182148-d96d-4545-a0c3-6061172e155a
+:reset: show
 #Ecrivez votre programme ici
 ```
 
@@ -371,6 +379,7 @@ En appliquant une racine carrée des deux côtés, on obtient que l'hypothénuse
 
 ```{exec} python
 :editor: c5ddfd27-6f5e-4583-a056-2aad1af5a4f4
+:reset: show
 #Importez sqrt et définissez la fonction ici
 
 
@@ -413,6 +422,7 @@ Complétez le programme ci-dessous de sorte qu'il affiche une année du 20ème s
 
 ```{exec} python
 :editor: 42ee1dbc-81a6-489a-a9f4-7e5429c4a28c
+:reset: show
 from random import randint
 annee_20_eme_siecle =
 print(annee_20_eme_siecle)
@@ -432,6 +442,7 @@ Dans le jeu du Devin, un nombre mystère est tiré au hasard entre 1 et 100. Pui
 Ecrivez un programme permettant de joueur à ce jeu ci-dessous.
 ```{exec} python
 :editor: b62084b2-8ade-44a9-b5af-42eec254fc0a
+:reset: show
 from random import randint
 
 #Complétez le programme à partir de là

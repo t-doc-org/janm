@@ -201,6 +201,7 @@ Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement 
 
 1.  ```{exec} python
     :editor:
+    :reset: show
     réponse = input("Tu aimes la pizza avec ananas ?")
     while réponse != "oui" and réponse != "Oui"
     réponse = input("Réfléchis bien ! Tu aimes la pizza ananas ?")
@@ -209,6 +210,7 @@ Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement 
 
 2.  ```{exec} python
     :editor:
+    :reset: show
     nb_affichage = int(input("Combien de fois veux-tu voir mon magnifique dessin ?"))
     i = 0
     while i < nb_affichage 
@@ -220,6 +222,7 @@ Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement 
 
 3.  ```{exec} python
     :editor:
+    :reset: show
     #Compte de 2 à 20 de 2 en 2
     compteur = 0
     while compteur >= 20:
@@ -231,6 +234,7 @@ Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement 
 
 4.  ```{exec} python
     :editor:
+    :reset: show
     quiz = input("Quelle est la capitale de la France ?")
     while quiz != "Paris":
         réponse = input("Faux ! Réessaie")
@@ -293,6 +297,7 @@ BOOM
 
 ```{exec} python
 :editor: 019a206d-424e-7a30-bd1e-cc4610f335e5
+:reset: show
 #Ecrivez votre code ici
 ```
 
@@ -348,6 +353,7 @@ Quelle table de multiplication voulez-vous voir ? <--- [4]
 
 ```{exec} python
 :editor: 019a206d-5a14-76e3-aed6-ab2c130f0605
+:reset: show
 #Ecrivez votre code ici
 
 ```
@@ -394,6 +400,7 @@ Vous avez fait 2 notes insuffisantes
 ```
 ```{exec} python
 :editor: 019a206d-8ef4-7964-9e8c-bb6983cc605b
+:reset: show
 #Ecrivez votre code ici
 
 ```
@@ -432,6 +439,7 @@ Au revoir !
 
 ```{exec} python
 :editor: 019a206d-b208-796c-b80e-e116390caa78
+:reset: show
 #Ecrivez votre code ici
 
 ```

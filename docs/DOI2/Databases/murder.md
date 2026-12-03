@@ -37,6 +37,7 @@ Quand vous aurez trouvé le coupable, vérifiez votre solution en bas de la page
 
 ```{exec} sql
 :editor: 360753b5-e4ec-48ea-bc14-9d74ec9aa883
+:reset: show
 :after: murder
 :output-style: max-height: 30rem;
 ```

@@ -213,16 +213,19 @@ Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement 
 
 1.  ```{exec} python
     :editor:
+    :reset: show
     print("Bonjour)
     ```
 
 2.  ```{exec} python
     :editor:
+    :reset: show
     print(hello)
     ```
 
 3.  ```{exec} python
     :editor:
+    :reset: show
     note = 4,5
     bonus = 0,2
     note_finale = note + bonus
@@ -230,12 +233,14 @@ Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement 
     ```
 4.  ```{exec} python
     :editor:
+    :reset: show
     prénom = Maxime
     print("Je m'appelle", prénom)
     ```
 
 5.  ```{exec} python
     :editor:
+    :reset: show
     longueur = 7
     largeur = 12
     périmetre = 2 * (Longueur + Largeur)
@@ -245,6 +250,7 @@ Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement 
 
 6.  ```{exec} python
     :editor:
+    :reset: show
     prix_pain = 3
     prix_beurre = 5
     print("Le prix du pain et du beurre est de" prix_pain + prix_beurre "CHF")
@@ -252,6 +258,7 @@ Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement 
 
 7.  ```{exec} python
     :editor:
+    :reset: show
     côté = 5
     aire = côté ** 2
     print("aire")
@@ -314,6 +321,7 @@ Finalement, affichez la moyenne calculée avec un `print()`. Le programme devrai
 
 ```{exec} python
 :editor: 019a201a-49fa-7d28-869b-23021823ece6
+:reset: show
 math = 
 francais = 
 allemand = 
@@ -356,6 +364,7 @@ Dans le `print()`, on commence par mettre le texte en guillemets, puis on le sé
 
 ```{exec} python
 :editor: 019a201a-7a40-71eb-b1c7-fab1a75325e7
+:reset: show
 #Ecrivez votre code ici
 
 ```
@@ -385,6 +394,7 @@ Le programme final doit afficher `Le prix total de l'ordinateur après réductio
 
 ```{exec} python
 :editor: 019a2046-a9f2-77c5-9a86-f4c98a8a3fbe
+:reset: show
 prix_processeur = 
 prix_barrette = 
 nombre_barrettes = 
@@ -430,6 +440,7 @@ Affichez le montant que chaque élève devra payer sachant que dans cet univers 
 
 ```{exec} python
 :editor: 019a201a-b6c2-701b-a29a-cf8e4b8d7f6f
+:reset: show
 nombre_élèves =
 
 #Calcul du prix du bowling

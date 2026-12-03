@@ -56,6 +56,7 @@ propriété `textContent`.
 
 ```{exec} html
 :editor: 019f01a0-0400-7400-8400-000000000400
+:reset: show
 :style: max-height: 18rem;
 <!DOCTYPE html>
 <html><body>
@@ -84,6 +85,7 @@ que l'on souhaite modifier.
 
 ```{exec} html
 :editor: 019f01a0-0401-7401-8401-000000000401
+:reset: show
 :style: max-height: 20rem;
 <!DOCTYPE html>
 <html><body>
@@ -122,6 +124,7 @@ On peut donc récupérer le texte actuel d'une balise pour le transformer.
 
 ```{exec} html
 :editor: 019f01a0-0402-7402-8402-000000000402
+:reset: show
 :style: max-height: 18rem;
 <!DOCTYPE html>
 <html><body>
@@ -144,6 +147,7 @@ affiche `"JavaScript c'est génial"` à la place de `"À remplacer"`.
 
 ```{exec} html
 :editor: 019f01a0-0403-7403-8403-000000000403
+:reset: show
 :style: max-height: 16rem;
 <!DOCTYPE html>
 <html><body>
@@ -170,6 +174,7 @@ un fond **jaune** et une taille de police de **32 pixels**.
 
 ```{exec} html
 :editor: 019f01a0-0404-7404-8404-000000000404
+:reset: show
 :style: max-height: 18rem;
 <!DOCTYPE html>
 <html><body>
@@ -199,6 +204,7 @@ Corrigez-les pour que le titre devienne `"Corrigé !"` et s'affiche en vert.
 
 ```{exec} html
 :editor: 019f01a0-0405-7405-8405-000000000405
+:reset: show
 :style: max-height: 18rem;
 <!DOCTYPE html>
 <html><body>
@@ -238,6 +244,7 @@ Les trois erreurs :
 
 ```{exec} html
 :editor: 019f01a0-0406-7406-8406-000000000406
+:reset: show
 :style: max-height: 18rem;
 <!DOCTYPE html>
 <html><body>
@@ -272,6 +279,7 @@ Le HTML ci-dessous contient trois paragraphes avec des `id` différents.
 
 ```{exec} html
 :editor: 019f01a0-0407-7407-8407-000000000407
+:reset: show
 :style: max-height: 20rem;
 <!DOCTYPE html>
 <html><body>
@@ -312,6 +320,7 @@ Par exemple, si le paragraphe contient `"Alice"`, il doit afficher
 
 ```{exec} html
 :editor: 019f01a0-0408-7408-8408-000000000408
+:reset: show
 :style: max-height: 18rem;
 <!DOCTYPE html>
 <html><body>

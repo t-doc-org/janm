@@ -99,6 +99,7 @@ display.show(smile)
 ```{exec} micropython
 :after: microbit-reset
 :editor:
+:reset: show
 from microbit import *
 
 display.scroll("Salut!")
@@ -154,6 +155,7 @@ Le **module microbit** contient de nombreuses images intégrées, telles que
     ```{exec} micropython
     :after: microbit-reset
     :editor:
+    :reset: show
     from microbit import *
 
     img = Image("00000:"
@@ -261,6 +263,7 @@ fonction.
 ```{exec} micropython
 :after: microbit-reset
 :editor: 92705dbe-1349-4d3b-b4ec-1af76ba48a91
+:reset: show
 :console-style: max-height: 10rem
 from microbit import *
 

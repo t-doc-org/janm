@@ -189,6 +189,7 @@ A ce stade, le jeu est déjà jouable. Cependant, afin qu'il soit vraiment inté
 ```{exec} python
 :then: pygame_end
 :editor: sdads
+:reset: show
 while True:
   refresh((112, 196, 209))
 ```

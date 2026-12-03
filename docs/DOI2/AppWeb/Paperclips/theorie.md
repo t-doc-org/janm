@@ -17,6 +17,7 @@ Cela signifie : « toutes les **1000 millisecondes** (= 1 seconde), exécute `ma
 
 ```{exec} html
 :editor: 019f01a0-0800-7800-8800-000000000800
+:reset: show
 :style: max-height: 18rem;
 :output-style: height: 4rem;
 <!DOCTYPE html>
@@ -64,6 +65,7 @@ let entier = Math.floor(Math.random() * 10);  // entier de 0 à 9
 
 ```{exec} html
 :editor: 019f01a0-0801-7801-8801-000000000801
+:reset: show
 :style: max-height: 18rem;
 :output-style: height: 4rem;
 <!DOCTYPE html>

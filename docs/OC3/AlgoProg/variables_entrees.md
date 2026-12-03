@@ -227,6 +227,7 @@ Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement 
 
 1.  ```{exec} python
     :editor:
+    :reset: show
     note = 4,5
     bonus = 0,2
     note_finale = note + bonus
@@ -235,6 +236,7 @@ Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement 
 
 2.  ```{exec} python
     :editor:
+    :reset: show
     longueur = 7
     largeur = 12
     périmetre = 2 * (Longueur + Largeur)
@@ -243,6 +245,7 @@ Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement 
 
 3.  ```{exec} python
     :editor:
+    :reset: show
     prix_pain = 3
     prix_beurre = 5
     print("Le prix du pain et du beurre est de" prix_pain + prix_beurre "CHF")
@@ -250,12 +253,14 @@ Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement 
 
 4.  ```{exec} python
     :editor:
+    :reset: show
     année_collège = input("En quelle année du collège es-tu ?")
     print("Encore", 4 - année_collège, " an(s) avant d'avoir ta matu !")
     ```
 
 5.  ```{exec} python
     :editor:
+    :reset: show
     #Essayez avec la note 4.5
     note = int(input("Quelle est ta dernière note en informatique ?"))
     print("Ta dernière note d'informatique est", note)
@@ -322,6 +327,7 @@ Vous avez besoin de :
 
 ```{exec} python
 :editor: 01a162e3-3a81-72b5-8c81-cfb0a3ba6b79
+:reset: show
 nb_oeufs = 2
 nb_citrons = 3
 kg_farine = 0.2
@@ -363,6 +369,7 @@ Affichez le montant que chaque élève devra payer sachant que dans cet univers 
 
 ```{exec} python
 :editor: 01a162e3-3a77-7403-8b5d-d7001c628aa9
+:reset: show
 nombre_élèves =
 
 #Calcul du prix du bowling

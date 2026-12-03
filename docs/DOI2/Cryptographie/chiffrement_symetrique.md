@@ -282,6 +282,7 @@ Vous pouvez modifier le code ci-dessous pour chiffrer différents messages avec 
 ```{exec} python
 :after: cesar
 :editor: fdd03faf-8203-4c80-9f48-cb47420d73a2
+:reset: show
 t = "BONJOUR COMMENT ALLEZ-VOUS"
 k = 6
 c = cesar_chiffrer(t, k)
@@ -293,6 +294,7 @@ Utilisez maintenant la fonction `cesar_dechiffrer` avec la clef $k=23$ afin de t
 ```{exec} python
 :after: cesar
 :editor: fb4cac35-5395-465f-bb5c-612ce6bffa86
+:reset: show
 c = "BPQ-ZB NRB QR ZLKKXFP I'EFPQLFOB QOXDFNRB AB AXOH MIXDRBFP IB PXDB ?"
 #Complétez ici
 ```
@@ -311,6 +313,7 @@ Pour cet exercice, vous n'avez pas connaissance de la clef de chiffrement utilis
 ```{exec} python
 :after: cesar
 :editor: 9a44b7db-acae-47c1-a790-63c27d64e698
+:reset: show
 c = "MZYUZFC ? BF’PYEPYOPK GZFD ALC WI ? XP DZFSLTEPK GZFD WP MZYUZFC ZF NZYDELEPK GZFD BFP N’PDE FYP MZYYP UZFCYRP, BFP UP WP GPFTWWP ZF YZY, ZF PYNZCP BFP N’PDE FYP UZFCYRP ZH TW QLFE SECP MZY ?"
 for k in range(1, 26):
   t = cesar_dechiffrer(c, k)
@@ -382,6 +385,7 @@ Le code Python ci-dessous compte les fréquences des lettres dans le texte chiff
 ```{exec} python
 :after: substitution
 :editor: c8f1a2b3-4d5e-6f7a-8b9c-0d1e2f3a4b5c
+:reset: show
 c = """Furnsyp h’qeqjn njc qvn h’qj ey, yvp lujn, yvp gqmvjljsyp jgqmp, zqvn yv fjerp nyr fq Lurpo Ejprmp syj n’qttpfqjo « Kjnoujrpn Epxypn ». Xq rptrpnpvoqjo yv nprtpvo wuq syj qeqfqjo yv lqyep. Eujfq fq xutjp zy zpnnjv. Uv zjnqjo zqvn fp fjerp : « Fpn nprtpvon wuqn qeqfpvo fpyr trujp ouyo pvojprp, nqvn fq gqxkpr. Pvnyjop jfn vp tpyepvo tfyn wuympr po jfn zurgpvo tpvzqvo fpn njc gujn zp fpyr zjmpnojuv. » H’qj qfurn wpqyxuyt rplfpxkj nyr fpn qepvoyrpn zp fq hyvmfp po, q guv ouyr, h’qj rpynnj, qepx yv xrqbuv zp xuyfpyr, q orqxpr guv trpgjpr zpnnjv."""
 frequences(c)
 ```
@@ -391,6 +395,7 @@ Utilisez maintenant le code ci-dessous pour tester vos hypothèses de substituti
 ```{exec} python
 :after: substitution
 :editor: d9e2f3a4-5b6c-7d8e-9f0a-1b2c3d4e5f6a
+:reset: show
 c = """Furnsyp h’qeqjn njc qvn h’qj ey, yvp lujn, yvp gqmvjljsyp jgqmp, zqvn yv fjerp nyr fq Lurpo Ejprmp syj n’qttpfqjo « Kjnoujrpn Epxypn ». Xq rptrpnpvoqjo yv nprtpvo wuq syj qeqfqjo yv lqyep. Eujfq fq xutjp zy zpnnjv. Uv zjnqjo zqvn fp fjerp : « Fpn nprtpvon wuqn qeqfpvo fpyr trujp ouyo pvojprp, nqvn fq gqxkpr. Pvnyjop jfn vp tpyepvo tfyn wuympr po jfn zurgpvo tpvzqvo fpn njc gujn zp fpyr zjmpnojuv. » H’qj qfurn wpqyxuyt rplfpxkj nyr fpn qepvoyrpn zp fq hyvmfp po, q guv ouyr, h’qj rpynnj, qepx yv xrqbuv zp xuyfpyr, q orqxpr guv trpgjpr zpnnjv."""
 k = {
     "a": "_", "b": "_", "c": "_", "d": "_", "e": "_", "f": "_",

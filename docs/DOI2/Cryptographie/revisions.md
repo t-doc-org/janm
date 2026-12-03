@@ -109,6 +109,7 @@ def cesar_dechiffrer(texte_chiffre, k):
 ```{exec} python
 :after: cesar_rev
 :editor: 019f0200-0c01-7c01-8c01-000000000c01
+:reset: show
 c = "KXRIDXGT"
 for k in range(1, 26):
     print(f"k={k} : {cesar_dechiffrer(c, k)}")

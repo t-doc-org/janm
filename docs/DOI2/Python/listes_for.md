@@ -175,6 +175,7 @@ Chacun des programmes suivants comporte au moins une erreur. Parfois, cette erre
 Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement et affichent un résultat logique.
 1.  ```{exec} python
     :editor: 3a57b4f1-345c-4d8c-8d22-3e6e61e40698
+    :reset: show
     #Affiche la liste des tâches à faire avec le texte TODO avant chaque tâche
     todo = ["Réviser math", "Devoir de français", "Apprendre Scedryk par coeur"]
     for tâche in todo:
@@ -183,6 +184,7 @@ Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement 
 
 2.  ```{exec} python
     :editor: 59f23471-e484-4cd5-823b-51f5d54133df
+    :reset: show
     #Affiche et numérote la liste des sources pour un travail
     sources = ["wikipedia.org", "universalis.fr", "cnrtl.fr", "rts.ch"]
 
@@ -195,6 +197,7 @@ Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement 
     ```
 3.  ```{exec} python
     :editor: c7f3e429-0171-47e0-ada8-b184f65d4a5f
+    :reset: show
     :after: pizzeria
     #Calcule le prix total de toutes les pizzas avec champignons
     prix = execute_sql("SELECT prix FROM Pizza WHERE description LIKE '%champignons%'")
@@ -209,6 +212,7 @@ Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement 
 
 4.  ```{exec} python
     :editor: d2a4d8ed-c98d-4af5-9a55-5a022f69b29c
+    :reset: show
 
     votes = ["oui", "non", "non", "oui", "oui", "non", "non", "oui", "non", "oui", "oui"]
     oui = 0
@@ -303,6 +307,7 @@ Tu es arrivé!
 
 ```{exec} python
 :editor: dc635abe-c4ee-4beb-badd-02733dff234e
+:reset: show
 itineraire = ["Bulle", "Riaz", "Marsens", "Echarlens", "Charmey"]
 
 # Complétez le programme à partir de là
@@ -324,6 +329,7 @@ Le programme ci-dessous définit deux listes contenant des gains et des pertes e
 
 ```{exec} python
 :editor: 2dd6801e-37d0-491b-8807-c493ec8d8e78
+:reset: show
 gains = [100, 50, 200.25, 90.50, 80, 200]
 pertes = [40, 59.95, 145]
 
@@ -359,6 +365,7 @@ Afficher commande_maximum
 ```{exec} python
 :after: pizzeria
 :editor: 438b05b3-4329-4d29-bb65-d85bde77a3a9
+:reset: show
 quantités = execute_sql("SELECT quantite FROM Commande")
 
 # Complétez le programme à partir de là
@@ -388,6 +395,7 @@ Le programme ci-dessous récupère le statut des commandes de pizza (`livrée`, 
 ```{exec} python
 :after: pizzeria
 :editor: 7d29f613-0533-438c-b3ad-7039d1dba998
+:reset: show
 statuts = execute_sql("SELECT statut FROM Commande")
 
 # Complétez le programme à partir de là
@@ -435,6 +443,7 @@ Avec cette liste, calculez les valeurs suivantes :
 ```{exec} python
 :after: python-liste-notes
 :editor: 7b52a83c-340a-4748-8f66-4b415d06aef6
+:reset: show
 notes = execute_sql("SELECT note FROM Bulletin")
 
 # Complétez le programme à partir de là

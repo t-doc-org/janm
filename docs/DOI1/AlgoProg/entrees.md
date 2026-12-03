@@ -39,6 +39,7 @@ Je vois que tu habites à {afficher le lieu}.
 
 ```{exec} python
 :editor: 01989971-667c-7a23-9178-fe068c410f2b
+:reset: show
 #Ecrivez votre code ici
 
 ```
@@ -59,6 +60,7 @@ Le programme ci-dessous devrait permettre de calculer l'année de naissance de l
 
 ```{exec} python
 :editor: 01989974-a6fe-7772-993a-b328c3037344
+:reset: show
 age = input("Quel âge avez-vous ?")
 annee = input("En quelle année sommes-nous")
 print("Vous êtes né.e en" annee - age "ou en" annee - age - 1)
@@ -88,6 +90,7 @@ Vous pouvez vérifier votre programme en contrôlant que `60.2`°F valent bien `
 
 ```{exec} python
 :editor: 01989975-6db0-7faf-861a-f5705647315f
+:reset: show
 #Ecrivez votre code ici
 
 ```
@@ -115,6 +118,7 @@ Vous avez besoin de :
 
 ```{exec} python
 :editor: 01989a68-020b-7273-a825-129e9a0b9b5c
+:reset: show
 nb_oeufs = 2
 nb_citrons = 3
 kg_farine = 0.2
@@ -155,6 +159,7 @@ Votre note est de : xxx
 
 ```{exec} python
 :editor: 0198997c-b076-7805-a162-6cd394a862bb
+:reset: show
 #Ecrivez votre code ici
 
 ```

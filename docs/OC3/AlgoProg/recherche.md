@@ -79,6 +79,7 @@ Traduisez le pseudo-code en Python en complétant la fonction ci-dessous. Exécu
 ```{exec} python
 :name: recherche-dichotomique-eleve
 :editor: 01a1e937-b281-7b94-9453-4c06150cf303
+:reset: show
 def recherche_dichotomique(liste, valeur):
     #Complétez le corps de la fonction
 

@@ -232,17 +232,20 @@ Chacun des programmes suivants comporte au moins une erreur. Parfois, cette erre
 Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement et affichent un résultat logique.
 1.  ```{exec} python
     :editor: 019a6a67-3215-7ea8-81b7-8237c8056c7c
+    :reset: show
     couleurs_arc_en_ciel = "rouge" "orange" "jaune" "vert" "bleu" "indigo" "violet"
     print(couleurs_arc_en_ciel)
     ```
 
 2.  ```{exec} python
     :editor: 019a6a6a-afb3-7bac-949a-a668c6385777
+    :reset: show
     profs_d_informatique = [Canvel, Marro, Dutoit, Blank, Lehmann, Jan]
     print(profs_d_informatique)
     ```
 3.  ```{exec} python
     :editor: 019a6a6d-7624-7ad2-b4b0-0568806366e4
+    :reset: show
     ordre_d_arrivée = ["Isaac", "Victor", "Pascal", "Lucien", "Bruno", "Aurélien"]
     print("Gagnant de la course :", ordre_d_arrivée[1])
     ```
@@ -250,6 +253,7 @@ Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement 
 
 4.  ```{exec} python
     :editor: 019a6a6d-87b1-7592-a4c3-90147e45aea9
+    :reset: show
     :after: pizzeria
 
     pizzas = execute_sql("SELECT nom FROM Pizza")
@@ -261,6 +265,7 @@ Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement 
 
 5.  ```{exec} python
     :editor: 019a6a6d-9708-7c24-86a0-6573105e2a2c
+    :reset: show
     sac = [] #Définit une liste vide
     objet = input("Quel objet veux-tu mettre dans ton sac ?")
     while objet != "STOP":
@@ -271,6 +276,7 @@ Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement 
 
 6.  ```{exec} python
     :editor: 019a6a6d-a2f9-7d9b-8aa4-829fdc0378f4
+    :reset: show
     #Retire tous les 0 de la liste
     bits = [1, 0, 1, 1, 0, 1, 0] #Ne pas toucher à cette ligne
     bits.remove(0)
@@ -337,6 +343,7 @@ Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement 
  1. Ecrivez un programme qui recherche toutes les adresses emails des utilisateurs de l'application de la pizzeria, les stocke dans une variable `emails`, puis les affiche.
 ```{exec} python
     :editor: 019a6a81-5b11-7669-9fd0-7aa50dc31aee
+    :reset: show
     :after: pizzeria
 
 ```
@@ -344,6 +351,7 @@ Corrigez chacun de ces codes de manière à ce qu'ils s'exécutent correctement 
 2. Ecrivez un programme qui recherche tous les numéros de téléphone commençant par `078` puis les affiche.
 ```{exec} python
     :editor: 019a6aa8-f179-7dd0-accb-a80c81275124
+    :reset: show
     :after: pizzeria
 
 ```
@@ -380,6 +388,7 @@ bleu
 
 ```{exec} python
 :editor: 5487e3b6-2af5-48fc-82d6-29ccd2600828
+:reset: show
 couleurs = ["noir", "blanc", "brun", "gris", "rouge", "jaune", "bleu"]
 
 #Complétez les index corrects
@@ -410,6 +419,7 @@ Le programme ci-dessous recherche tous les prix des pizzas et, avec le `ORDER BY
 
 ```{exec} python
 :editor: 019a6a8f-c799-770f-9168-3df90e739050
+:reset: show
 :after: pizzeria
 prix = execute_sql("SELECT prix FROM Pizza ORDER BY prix ASC")
 
@@ -444,6 +454,7 @@ erreur, car cet index n'existe pas.
 
 ```{exec} python
 :editor: 019a6ab8-e2eb-7e6b-8059-a807dc944f8b
+:reset: show
 # Écrivez le programme ici
 ```
 
@@ -468,6 +479,7 @@ Dans la base de données de la pizzeria, la colonne *description* de la table *P
 Complétez le programme ci-dessous de manière qu'il fonctionne correctement.
 ```{exec} python
 :editor: 019a6aad-5c8b-7006-9ef5-f0c2e1ef5942
+:reset: show
 :after: pizzeria
 pizza_avec_jambon = execute_sql("SELECT nom FROM Pizza WHERE description ...")
 pizza_avec_champignons = execute_sql("SELECT nom FROM Pizza WHERE description ...")
@@ -531,6 +543,7 @@ Afficher la liste des ingrédients finale
 Ecrivez ce programme au complet ci-dessous
 ```{exec} python
 :editor: 019a6aa3-f3c2-7cb1-8e50-2168f735c246
+:reset: show
 #Ecrivez votre code ici
 ```
 
