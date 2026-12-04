@@ -1,4 +1,4 @@
-# Pygame - TP 3-5
+# Pygame - TP 4-6
 
 ```{metadata}
 :recursive:

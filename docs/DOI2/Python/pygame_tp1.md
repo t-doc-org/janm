@@ -52,7 +52,7 @@ if "main" in globals():
 pygame.quit()
 ```
 
-# Pygame - TP 2
+# Pygame - TP 3
 
 [Documentation du module](pygame_doc.md)
 
@@ -169,6 +169,29 @@ L'apparition et disparition des tuyaux devrait maintenant être parfaitement imp
 `````
 `````{tab-item} 10
 :sync: etape10
+Pour l'instant, toutes les paires de tuyaux apparaissent à la même hauteur : le jeu est bien trop facile ! Nous allons tirer au hasard la hauteur de chaque paire avec `randint(min, max)`, qui renvoie un nombre entier aléatoire entre `min` et `max` (compris).
+
+L'espace entre les deux tuyaux doit toujours rester le même : on ne tire donc au hasard **qu'une seule** valeur, la position verticale `y_haut` du tuyau du haut, puis on en déduit celle du tuyau du bas.
+
+```{image} images/flappy_randint.svg
+:alt: Schéma des positions des tuyaux en fonction de y_haut
+:align: center
+:width: 100%
+```
+
+**Quelles valeurs mettre dans le `randint()` ?**
+ - Les coordonnées d'un acteur sont celles de son **centre**. Un tuyau mesure 500 pixels de haut : ses bords sont donc à 250 pixels de son centre.
+ - Le bas du tuyau du haut se trouve en `y_haut + 250`. Pour que l'ouverture reste entièrement visible, avec une marge de 50 pixels, ce bord doit se trouver entre 50 et 250 (l'ouverture mesure 300 pixels et l'écran 600). Il faut donc que `y_haut` soit compris entre **-200** et **0**.
+ - Le centre du tuyau du bas se trouve toujours 250 + 300 + 250 = **800** pixels plus bas que celui du tuyau du haut, c'est-à-dire en `y_haut + 800`.
+
+**À vous de jouer** : quand le timer est terminé,
+ - créez une variable `y_haut` qui reçoit une valeur aléatoire avec `randint(-200, 0)` ;
+ - créez le tuyau du haut à la hauteur `y_haut`, et le tuyau du bas à la hauteur `y_haut + 800`.
+
+*Vérification : avec `y_haut = -100`, vous retrouvez exactement les positions de l'étape 8 (`-100` et `700`).*
+`````
+`````{tab-item} 11
+:sync: etape11
 Le jeu doit maintenant s'arrêter lorsque Flappy Bird entre en collision avec un tuyau.
  - Créez une nouvelle variable `gameover = False` avant la boucle de jeu
  - Dans la boucle de jeu, ajoutez la logique suivante : *Pour chaque tuyau de la liste, si le Flappy Bird entre en collision avec ce tuyau, alors gameover devient True*
@@ -178,7 +201,6 @@ Le jeu doit maintenant s'arrêter lorsque Flappy Bird entre en collision avec un
 :sync: perso
 A ce stade, le jeu est déjà jouable. Cependant, afin qu'il soit vraiment intéressant, certains éléments manquent. Choisissez des améliorations dans la liste ci-dessous et implémentez-en au moins une.
 
- - Les tuyaux n'apparaissent pas tous à la même hauteur, mais avec un décalage aléatoire en utilisant `randint()`
  - Un texte de gameover s'affiche quand on perd
  - Ce même texte de gameover contient un score correspondant au nombre de paires de tuyaux que l'on a esquivé
  - Appuyer sur une touche quand on a perdu permet de redémarrer le jeu
@@ -194,7 +216,7 @@ while True:
   refresh((112, 196, 209))
 ```
 
-````{solution} Solution (étapes 1 à 10)
+````{solution} Solution (étapes 1 à 11)
 ```{code-block} python
 # Étape 1 : l'oiseau
 bird = Actor("bird.png", 50, 50)
@@ -211,7 +233,7 @@ timer_tuyaux.start()
 # Étape 8 : liste des tuyaux
 tuyaux = []
 
-# Étape 10 : fin de partie
+# Étape 11 : fin de partie
 gameover = False
 
 while True:
@@ -229,8 +251,10 @@ while True:
 
     # Étapes 7 et 8 : nouveaux tuyaux toutes les 3 secondes
     if timer_tuyaux.is_finished():
-      tuyau_haut = Actor("tuyau_haut.png", 650, -100)
-      tuyau_bas = Actor("tuyau_bas.png", 650, 700)
+      # Étape 10 : hauteur aléatoire, toujours le même espacement
+      y_haut = randint(-200, 0)
+      tuyau_haut = Actor("tuyau_haut.png", 650, y_haut)
+      tuyau_bas = Actor("tuyau_bas.png", 650, y_haut + 800)
       tuyaux.append(tuyau_haut)
       tuyaux.append(tuyau_bas)
       timer_tuyaux.start()
@@ -242,7 +266,7 @@ while True:
       if tuyau.get_x() < -100:
         tuyaux.remove(tuyau)
 
-    # Étape 10 : collision
+    # Étape 11 : collision
     for tuyau in tuyaux:
       if bird.collide(tuyau):
         gameover = True

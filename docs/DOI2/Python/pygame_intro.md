@@ -49,7 +49,7 @@ setup_canvas()
 :class: hidden
 ```
 
-# Pygame - TP 1 : Découverte
+# Pygame - TP 1-2 : Découverte
 
 ```{image} images/pygame_logo.png
 :width: 60%
