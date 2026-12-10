@@ -4,8 +4,20 @@
 ```{metadata}
 exec:
   python:
+    packages: [pygame-ce]
+    env:
+        PYGAME_HIDE_SUPPORT_PROMPT:
     files:
       pizzeria.sql:
+      gift_red.png:
+      gift_blue.png:
+      gift_yellow.png:
+      pacman.png:
+      coin.png:
+      roger.png:
+      strawberry.png:
+      banana.png:
+      orange.png:
 ```
 
 # Listes - Boucle for
@@ -484,5 +496,295 @@ print("Il y a", nb_bonnes_notes, "bonnes notes.")
 print("La moyenne est de", moyenne)
 print("La meilleure note obtenue est", meilleure_note)
 
+```
+````
+
+
+## Exercices avec Pygame
+
+Les exercices suivants utilisent les listes et la boucle `for` dans de petits jeux Pygame. Toutes les fonctions utilisées sont décrites dans la [documentation du module](pygame_doc.md).
+
+```{exec} python
+:name: setup
+:when:
+:class: hidden
+import tdoc.pygame
+setup_canvas()
+```
+
+```{exec} python
+:name: pygame_start
+:when:
+:class: hidden
+:include: code/pygame_start.py
+```
+
+```{exec} python
+:name: pygame_end
+:when:
+:class: hidden
+:include: code/pygame_end.py
+```
+
+```{defaults} exec
+:env: main
+:after: setup pygame_start
+:style: max-height: 25rem;
+```
+
+### Exercice {num1}`exercice-listes`
+Le programme ci-dessous crée une liste de 5 cadeaux. La boucle de jeu est déjà écrite, mais aucun cadeau ne s'affiche.
+
+1. Dans la boucle de jeu, ajoutez une boucle `for` qui dessine chaque cadeau de la liste.
+
+   *Avant cela, essayez d'écrire simplement `cadeaux.draw()` dans la boucle de jeu. Que se passe-t-il ? Pourquoi ?*
+2. Complétez la boucle de jeu pour que tous les cadeaux tombent vers le bas.
+3. Pour aller plus loin : lorsqu'un cadeau sort de l'écran par le bas, il réapparaît en haut de l'écran (en `y = -50`), à une position horizontale au hasard. Il pleut alors des cadeaux sans fin.
+
+```{exec} python
+:then: pygame_end
+:editor: de279a7f-2757-42ef-94f7-1faef52d71dd
+:reset: show
+cadeaux = [
+  Actor("gift_red.png", 80, 50),
+  Actor("gift_blue.png", 200, -60),
+  Actor("gift_yellow.png", 320, 20),
+  Actor("gift_red.png", 440, -120),
+  Actor("gift_blue.png", 540, -10),
+]
+
+while True:
+  refresh((25, 35, 80))
+
+  # Complétez la boucle de jeu à partir de là
+```
+
+````{solution}
+`cadeaux.draw()` provoque l'erreur `'list' object has no attribute 'draw'`. La méthode `draw()` appartient aux **acteurs**, pas aux listes : une liste ne sait pas se dessiner elle-même. Il faut donc la parcourir et dessiner les acteurs un par un.
+
+```{code-block} python
+cadeaux = [
+  Actor("gift_red.png", 80, 50),
+  Actor("gift_blue.png", 200, -60),
+  Actor("gift_yellow.png", 320, 20),
+  Actor("gift_red.png", 440, -120),
+  Actor("gift_blue.png", 540, -10),
+]
+
+while True:
+  refresh((25, 35, 80))
+
+  for cadeau in cadeaux:
+    cadeau.move(0, 2)
+    # Pour aller plus loin
+    if cadeau.get_top() > 600:
+      cadeau.set_position(randint(40, 560), -50)
+    cadeau.draw()
+```
+On peut aussi écrire deux boucles `for` séparées, une pour le déplacement et une pour le dessin : le résultat est le même.
+````
+
+### Exercice {num1}`exercice-listes`
+Pac-Man, que l'on déplace avec les flèches du clavier, doit ramasser les 8 pièces d'or. La boucle `for` qui dessine les pièces et l'affichage du score sont déjà programmés.
+
+1. Complétez la boucle `for` existante : si Pac-Man touche la pièce, le score augmente de 1.
+
+   *Testez votre programme : que se passe-t-il lorsque Pac-Man reste immobile sur une pièce ?*
+2. Corrigez ce problème : une pièce ramassée doit disparaître et ne plus rapporter de point. Utilisez pour cela `kill()`.
+3. Pour aller plus loin : lorsque toutes les pièces ont été ramassées, affichez le texte `Bravo !` au centre de l'écran. Votre condition doit rester correcte si l'on ajoute des pièces à la liste.
+
+```{exec} python
+:then: pygame_end
+:editor: 72251759-430b-460a-8edd-f4fe2ea5e413
+:reset: show
+pacman = Actor("pacman.png", 300, 300)
+pieces = [
+  Actor("coin.png", 100, 100),
+  Actor("coin.png", 300, 80),
+  Actor("coin.png", 500, 120),
+  Actor("coin.png", 80, 300),
+  Actor("coin.png", 520, 320),
+  Actor("coin.png", 150, 500),
+  Actor("coin.png", 300, 520),
+  Actor("coin.png", 470, 480),
+]
+score = 0
+txt_score = Text("Score : 0", 80, 30, (255, 255, 255))
+
+while True:
+  refresh((0, 0, 40))
+
+  touches = get_pressed_keys()
+  if "RIGHT" in touches:
+    pacman.move(4, 0)
+  if "LEFT" in touches:
+    pacman.move(-4, 0)
+  if "UP" in touches:
+    pacman.move(0, -4)
+  if "DOWN" in touches:
+    pacman.move(0, 4)
+
+  for piece in pieces:
+    piece.draw()
+
+  pacman.draw()
+  txt_score.set_text(f"Score : {score}")
+  txt_score.draw()
+```
+
+````{solution}
+Sans `kill()`, la boucle de jeu tourne 60 fois par seconde : tant que Pac-Man touche la pièce, `collide()` renvoie `True` à chaque tour et le score augmente d'environ **60 points par seconde**. Une pièce *killed* n'est plus dessinée par `draw()` et `collide()` renvoie toujours `False` pour elle : elle ne rapporte donc qu'un seul point.
+
+```{code-block} python
+pacman = Actor("pacman.png", 300, 300)
+pieces = [
+  Actor("coin.png", 100, 100),
+  Actor("coin.png", 300, 80),
+  Actor("coin.png", 500, 120),
+  Actor("coin.png", 80, 300),
+  Actor("coin.png", 520, 320),
+  Actor("coin.png", 150, 500),
+  Actor("coin.png", 300, 520),
+  Actor("coin.png", 470, 480),
+]
+score = 0
+txt_score = Text("Score : 0", 80, 30, (255, 255, 255))
+# Pour aller plus loin
+txt_bravo = Text("Bravo !", 300, 300, (255, 200, 40), (0, 0, 40), 80)
+
+while True:
+  refresh((0, 0, 40))
+
+  touches = get_pressed_keys()
+  if "RIGHT" in touches:
+    pacman.move(4, 0)
+  if "LEFT" in touches:
+    pacman.move(-4, 0)
+  if "UP" in touches:
+    pacman.move(0, -4)
+  if "DOWN" in touches:
+    pacman.move(0, 4)
+
+  for piece in pieces:
+    if pacman.collide(piece):
+      score = score + 1
+      piece.kill()
+    piece.draw()
+
+  pacman.draw()
+  txt_score.set_text(f"Score : {score}")
+  txt_score.draw()
+  # Pour aller plus loin : len(pieces) plutôt que 8
+  if score == len(pieces):
+    txt_bravo.draw()
+```
+````
+
+### Exercice {num1}`exercice-listes`
+Roger a faim ! Dans ce jeu, une fraise apparaît sur le terrain toutes les 2 secondes, et Roger doit les manger avant qu'elles ne s'accumulent. Le déplacement de Roger avec les flèches et l'affichage du score sont déjà programmés. Complétez le programme étape par étape, en le testant après chaque étape.
+
+1. **Apparition des fruits.** Avant la boucle de jeu, créez un Timer de 2 secondes et démarrez-le. Dans la boucle de jeu, lorsque ce Timer est terminé :
+   - créez une fraise à une position aléatoire avec `Actor("strawberry.png", randint(30, 570), randint(80, 570))` ;
+   - ajoutez-la à la liste `fruits` avec `append()` ;
+   - redémarrez le Timer.
+2. **Affichage.** Dessinez tous les fruits de la liste avec une boucle `for`. Une nouvelle fraise doit apparaître toutes les 2 secondes.
+3. **Roger mange.** Écrivez une boucle `for` qui teste, pour chaque fruit, si Roger le touche. Si c'est le cas, le score augmente de 1 et le fruit est éliminé avec `kill()`. Puis, dans une **deuxième** boucle `for`, retirez de la liste avec `remove()` tous les fruits *killed* (`fruit.is_killed()` renvoie alors `True`).
+
+   *Pourquoi deux boucles ? Lorsqu'on retire un élément d'une liste pendant qu'on la parcourt avec `for`, Python saute l'élément suivant. On marque donc d'abord les fruits mangés, puis on les retire dans une boucle à part.*
+4. **Défaite.** Si 5 fruits ou plus attendent sur le terrain, Roger a perdu : le texte `Game over` s'affiche au centre de l'écran, Roger ne bouge plus et plus aucun fruit n'apparaît. Utilisez une variable `gameover` comme dans les TP Pygame.
+
+   *Question : pourquoi faut-il vraiment retirer les fruits mangés de la liste pour que cette étape fonctionne ? Un simple `kill()` ne suffirait-il pas ?*
+5. Pour aller plus loin :
+   - le fruit qui apparaît est choisi au hasard parmi `"strawberry.png"`, `"banana.png"` et `"orange.png"` grâce à `choice()` ;
+   - Roger ne peut pas sortir de l'écran ;
+   - les fruits apparaissent de plus en plus vite.
+
+```{exec} python
+:then: pygame_end
+:editor: 28559b0b-0dcb-4268-901e-a34e43329a81
+:reset: show
+roger = Actor("roger.png", 300, 300)
+fruits = []
+score = 0
+txt_score = Text("Fruits mangés : 0", 110, 30, (0, 0, 0))
+
+while True:
+  refresh((140, 210, 100))
+
+  touches = get_pressed_keys()
+  if "RIGHT" in touches:
+    roger.move(4, 0)
+  if "LEFT" in touches:
+    roger.move(-4, 0)
+  if "UP" in touches:
+    roger.move(0, -4)
+  if "DOWN" in touches:
+    roger.move(0, 4)
+
+  roger.draw()
+  txt_score.set_text(f"Fruits mangés : {score}")
+  txt_score.draw()
+```
+
+````{solution}
+Réponse à la question de l'étape 4 : un fruit *killed* n'est plus dessiné, mais il est toujours **dans la liste**. Avec `kill()` seulement, `len(fruits)` compterait aussi les fruits déjà mangés : la liste grandirait d'un fruit toutes les 2 secondes quoi que fasse Roger, et la partie serait perdue au bout de 10 secondes.
+
+```{code-block} python
+roger = Actor("roger.png", 300, 300)
+fruits = []
+score = 0
+txt_score = Text("Fruits mangés : 0", 110, 30, (0, 0, 0))
+
+# Étape 1
+timer_fruits = Timer(2)
+timer_fruits.start()
+
+# Étape 4
+gameover = False
+txt_gameover = Text("Game over", 300, 300, (0, 0, 0), (255, 90, 20), 60)
+
+while True:
+  refresh((140, 210, 100))
+
+  if gameover == False:
+    touches = get_pressed_keys()
+    if "RIGHT" in touches:
+      roger.move(4, 0)
+    if "LEFT" in touches:
+      roger.move(-4, 0)
+    if "UP" in touches:
+      roger.move(0, -4)
+    if "DOWN" in touches:
+      roger.move(0, 4)
+
+    # Étape 1 : un nouveau fruit toutes les 2 secondes
+    if timer_fruits.is_finished():
+      fruit = Actor("strawberry.png", randint(30, 570), randint(80, 570))
+      fruits.append(fruit)
+      timer_fruits.start()
+
+    # Étape 3 : Roger mange les fruits qu'il touche...
+    for fruit in fruits:
+      if roger.collide(fruit):
+        score = score + 1
+        fruit.kill()
+    # ... puis on retire les fruits mangés de la liste
+    for fruit in fruits:
+      if fruit.is_killed():
+        fruits.remove(fruit)
+
+    # Étape 4 : trop de fruits sur le terrain
+    if len(fruits) >= 5:
+      gameover = True
+
+  # Étape 2
+  for fruit in fruits:
+    fruit.draw()
+
+  roger.draw()
+  txt_score.set_text(f"Fruits mangés : {score}")
+  txt_score.draw()
+  if gameover:
+    txt_gameover.draw()
 ```
 ````
